@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#080c17"/><stop offset="100%" stop-color="#131c31"/></linearGradient>
+    <radialGradient id="g1" cx="18%" cy="18%" r="52%"><stop offset="0%" stop-color="#c084fc" stop-opacity="0.22"/><stop offset="100%" stop-color="#c084fc" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g2" cx="85%" cy="82%" r="52%"><stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.2"/><stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect width="1280" height="720" fill="url(#g1)"/>
+  <rect width="1280" height="720" fill="url(#g2)"/>
+  <text x="64" y="88" fill="#f8fafc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="34" font-weight="800" letter-spacing="-0.6">AI &amp; ML Suite — Computer Vision, NLP &amp; RecSys</text>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="600"><rect x="64" y="110" width="216" height="34" rx="17" fill="#1e293b" stroke="#c084fc" stroke-opacity="0.55"/><text x="172.0" y="132" fill="#e2e8f0" text-anchor="middle">TensorFlow / Keras</text><rect x="292" y="110" width="156" height="34" rx="17" fill="#1e293b" stroke="#2dd4bf" stroke-opacity="0.55"/><text x="370.0" y="132" fill="#e2e8f0" text-anchor="middle">Scikit-learn</text><rect x="460" y="110" width="206" height="34" rx="17" fill="#1e293b" stroke="#c084fc" stroke-opacity="0.55"/><text x="563.0" y="132" fill="#e2e8f0" text-anchor="middle">Flask / Streamlit</text><rect x="678" y="110" width="166" height="34" rx="17" fill="#1e293b" stroke="#2dd4bf" stroke-opacity="0.55"/><text x="761.0" y="132" fill="#e2e8f0" text-anchor="middle">Pandas / NLTK</text></g>
+  <rect x="64" y="176" width="1152" height="482" rx="22" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <rect x="64" y="176" width="1152" height="46" rx="22" fill="#1e293b"/>
+  <circle cx="96" cy="199" r="6" fill="#ef4444"/><circle cx="116" cy="199" r="6" fill="#f59e0b"/><circle cx="136" cy="199" r="6" fill="#22c55e"/>
+  <text x="166" y="204" fill="#94a3b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">END-TO-END MACHINE LEARNING &amp; DATA SCIENCE APPS</text>
+  <rect x="96" y="248" width="340" height="92" rx="14" fill="#162033" stroke="#c084fc" stroke-opacity="0.45"/>
+  <text x="120" y="280" fill="#94a3b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="600">CAPABILITY 01</text>
+  <text x="120" y="318" fill="#c084fc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="26" font-weight="800">Computer Vision</text>
+  <rect x="468" y="248" width="340" height="92" rx="14" fill="#162033" stroke="#2dd4bf" stroke-opacity="0.45"/>
+  <text x="492" y="280" fill="#94a3b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="600">CAPABILITY 02</text>
+  <text x="492" y="318" fill="#2dd4bf" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="26" font-weight="800">NLP Sentiment</text>
+  <rect x="840" y="248" width="344" height="92" rx="14" fill="#162033" stroke="#475569"/>
+  <text x="864" y="280" fill="#94a3b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="600">CAPABILITY 03</text>
+  <text x="864" y="318" fill="#f8fafc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="26" font-weight="800">RecSys Engine</text>
+  <rect x="96" y="366" width="1088" height="260" rx="16" fill="#0b1120" stroke="#1e293b"/>
+  <text x="128" y="408" fill="#c084fc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="700">PRODUCTION ARCHITECTURE &amp; DELIVERABLES</text>
+  <circle cx="136" cy="456" r="5" fill="#c084fc"/><text x="156" y="462" fill="#e2e8f0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="500">Image Classification (TensorFlow/Keras/Flask) &amp; Student Predictor</text>
+  <circle cx="136" cy="516" r="5" fill="#2dd4bf"/><text x="156" y="522" fill="#e2e8f0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="500">Sentiment Analysis NLP web tool (Python, NLTK, Scikit-learn, Streamlit)</text>
+  <circle cx="136" cy="576" r="5" fill="#c084fc"/><text x="156" y="582" fill="#e2e8f0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="500">E-commerce Product Recommendation Engine (Collaborative Filtering)</text>
+</svg>
