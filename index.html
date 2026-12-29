@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Abdelrahman Mostafa — Senior Full-Stack, Mobile, VoIP & AI Engineer</title>
-  <meta name="description" content="Senior Full-Stack, Mobile & AI Systems Engineer (6+ years | 100% 5.0★ Upwork | 3,188+ GitHub contributions). .NET 9/10, Laravel 10/12, React 19, React Native, Flutter, Telnyx/Twilio VoIP, OpenAI/Claude, Puppeteer/Playwright & Docker." />
+  <title>Abdelrahman Mostafa — Senior Full-Stack, Mobile, VoIP &amp; AI Engineer</title>
+  <meta name="description" content="Senior Full-Stack, Mobile & AI Systems Engineer (6+ years | 100% 5.0★ Upwork | 3,188+ GitHub contributions). 39+ production projects across .NET 8–10, Laravel 8–12, React 19, React Native, Flutter, Qt6/C++, VoIP, AI & Docker." />
   <link rel="canonical" href="https://abdoabudeif.me/" />
   <meta property="og:title" content="Abdelrahman Mostafa — Senior Full-Stack, Mobile, VoIP & AI Engineer" />
-  <meta property="og:description" content="Architecting production SaaS, real-time VoIP/AI platforms, stealth scraping engines, 360° WebGL tours, and cross-platform web, mobile & desktop apps." />
+  <meta property="og:description" content="39+ production systems across .NET, Laravel, React, React Native, Flutter, VoIP, AI, 3D WebGL & scraping/automation." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://abdoabudeif.me/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -36,11 +36,11 @@
       line-height: 1.65;
     }
     a { color: inherit; text-decoration: none; }
-    .container { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
     nav {
       position: sticky; top: 0; z-index: 50;
       backdrop-filter: blur(14px);
-      background: rgba(7, 11, 20, 0.84);
+      background: rgba(7, 11, 20, 0.85);
       border-bottom: 1px solid var(--border);
     }
     .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 68px; gap: 14px; }
@@ -89,7 +89,7 @@
       background: linear-gradient(135deg, #f8fafc 10%, var(--accent) 55%, var(--accent-2) 100%);
       -webkit-background-clip: text; -webkit-text-fill-color: transparent;
     }
-    .hero-sub { color: var(--muted); font-size: 1.07rem; max-width: 760px; margin-bottom: 30px; }
+    .hero-sub { color: var(--muted); font-size: 1.07rem; max-width: 780px; margin-bottom: 30px; }
     .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 44px; }
     .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; }
     .stat-card {
@@ -100,10 +100,11 @@
     .stat-label { font-size: 0.84rem; color: var(--muted); margin-top: 2px; }
     section { padding: 66px 0; border-top: 1px solid var(--border); }
     .section-title { font-size: 1.8rem; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 10px; }
-    .section-sub { color: var(--muted); margin-bottom: 28px; max-width: 740px; }
-    .filter-bar { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 28px; }
+    .section-sub { color: var(--muted); margin-bottom: 24px; max-width: 760px; }
+    .controls-row { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: space-between; margin-bottom: 26px; }
+    .filter-bar { display: flex; flex-wrap: wrap; gap: 8px; }
     .filter-btn {
-      padding: 8px 16px; border-radius: 999px; font-size: 0.84rem; font-weight: 600;
+      padding: 8px 15px; border-radius: 999px; font-size: 0.83rem; font-weight: 600;
       background: var(--surface); border: 1px solid var(--border); color: var(--muted);
       cursor: pointer; transition: all 0.15s ease;
     }
@@ -112,6 +113,12 @@
       background: linear-gradient(135deg, var(--accent), var(--accent-2));
       color: #06101f; border-color: transparent;
     }
+    .search-input {
+      background: var(--surface); border: 1px solid var(--border); color: var(--text);
+      padding: 9px 14px; border-radius: 10px; font-size: 0.88rem; min-width: 240px; outline: none;
+    }
+    .search-input:focus { border-color: var(--accent); }
+    .count-note { font-size: 0.85rem; color: var(--muted); margin-bottom: 18px; }
     .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 22px; }
     .card {
       background: rgba(15, 23, 42, 0.8); border: 1px solid var(--border);
@@ -125,17 +132,17 @@
       border-bottom: 1px solid var(--border); background: #0b1120;
     }
     .card-body {
-      padding: 22px; display: flex; flex-direction: column; flex: 1; justify-content: space-between;
+      padding: 20px; display: flex; flex-direction: column; flex: 1; justify-content: space-between;
     }
     .card-kicker {
-      font-size: 0.74rem; font-weight: 700; text-transform: uppercase;
-      letter-spacing: 0.08em; color: var(--accent); margin-bottom: 8px;
+      font-size: 0.73rem; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.08em; color: var(--accent); margin-bottom: 7px;
     }
-    .card h3 { font-size: 1.1rem; font-weight: 700; margin-bottom: 8px; line-height: 1.35; }
-    .card p { font-size: 0.89rem; color: var(--muted); margin-bottom: 16px; }
+    .card h3 { font-size: 1.06rem; font-weight: 700; margin-bottom: 8px; line-height: 1.35; }
+    .card p { font-size: 0.87rem; color: var(--muted); margin-bottom: 16px; }
     .tags { display: flex; flex-wrap: wrap; gap: 7px; }
     .tag {
-      font-size: 0.74rem; font-weight: 600; color: #cbd5e1;
+      font-size: 0.73rem; font-weight: 600; color: #cbd5e1;
       background: rgba(148, 163, 184, 0.1); border: 1px solid var(--border);
       padding: 4px 10px; border-radius: 999px;
     }
@@ -171,6 +178,7 @@
     @media (max-width: 820px) {
       .nav-links a:not(.btn) { display: none; }
       header.hero { padding: 54px 0 42px; }
+      .search-input { width: 100%; }
     }
   </style>
 </head>
@@ -179,8 +187,8 @@
     <div class="container nav-inner">
       <div class="brand">abdoabudeif<span>.me</span></div>
       <div class="nav-links">
-        <a href="#projects">All 24 Projects</a>
-        <a href="#stack">Tech Stack</a>
+        <a href="#projects">All 39 Projects</a>
+        <a href="#stack">Tech Stack (70+)</a>
         <a href="https://github.com/TWhYNoTT" target="_blank" rel="noopener">GitHub</a>
         <a href="mailto:abdoabudeif@gmail.com">Email</a>
         <a class="btn btn-wa" href="https://wa.me/201128582404" target="_blank" rel="noopener">WhatsApp</a>
@@ -194,7 +202,7 @@
       <div class="badge"><span class="dot"></span> Available for Senior Contracts &amp; Consulting</div>
       <h1>Senior Full-Stack, Mobile, <span class="gradient-text">VoIP &amp; AI Systems</span> Engineer</h1>
       <p class="hero-sub">
-        6+ years architecting and shipping 25+ production systems across <strong>.NET 8/9/10</strong>, <strong>Laravel 8–12</strong>, <strong>React 19</strong>, <strong>React Native</strong>, <strong>Flutter</strong>, <strong>Qt6/C++</strong>, <strong>Telnyx/Twilio VoIP</strong>, <strong>OpenAI/Claude</strong>, and high-scale <strong>Puppeteer/Playwright</strong> automation.
+        6+ years architecting and shipping <strong>39+ production systems</strong> across <strong>.NET 8/9/10</strong>, <strong>Laravel 8–12</strong>, <strong>React 19</strong>, <strong>React Native</strong>, <strong>Flutter</strong>, <strong>Qt6/C++</strong>, <strong>Telnyx/Twilio VoIP</strong>, <strong>OpenAI/Claude</strong>, and high-scale <strong>Puppeteer/Playwright</strong> automation.
       </p>
       <div class="hero-cta">
         <a class="btn btn-primary" href="https://www.upwork.com/freelancers/~01448c570fc7f814d5" target="_blank" rel="noopener">Hire Me on Upwork (5.0★)</a>
@@ -216,7 +224,7 @@
           <div class="stat-label">Verified GitHub Contributions</div>
         </div>
         <div class="stat-card">
-          <div class="stat-val">25+ Systems</div>
+          <div class="stat-val">39+ Projects</div>
           <div class="stat-label">Shipped Across US, EU &amp; MENA</div>
         </div>
       </div>
@@ -225,304 +233,450 @@
 
   <section id="projects">
     <div class="container">
-      <h2 class="section-title">Flagship Production Systems &amp; Client Platforms</h2>
-      <p class="section-sub">Every major ecosystem I've architected and shipped across cloud telephony, live auto auctions, construction tech, fintech AI, ERPs, mobile/desktop apps, 3D WebGL, and scraping/automation.</p>
+      <h2 class="section-title">Complete Portfolio — All 39 Production Projects</h2>
+      <p class="section-sub">Every individual system, mobile/desktop client, scraping engine, AI pipeline, 3D WebGL tool, and enterprise portal I've built—filter by category or search any technology.</p>
 
-      <div class="filter-bar" role="tablist" aria-label="Filter projects">
-        <button class="filter-btn active" data-filter="all">All 24 Projects</button>
-        <button class="filter-btn" data-filter="voip-ai">VoIP, AI &amp; Messaging</button>
-        <button class="filter-btn" data-filter="web-saas">SaaS, ERPs &amp; Enterprise</button>
-        <button class="filter-btn" data-filter="mobile-desktop">Mobile &amp; Desktop</button>
-        <button class="filter-btn" data-filter="scraping-data">Scraping, Data &amp; Sync</button>
-        <button class="filter-btn" data-filter="3d-ecom">3D WebGL &amp; E-Commerce</button>
+      <div class="controls-row">
+        <div class="filter-bar" role="tablist" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="all">All (39)</button>
+          <button class="filter-btn" data-filter="voip-ai">VoIP, AI &amp; Messaging</button>
+          <button class="filter-btn" data-filter="web-saas">SaaS, ERPs &amp; Enterprise</button>
+          <button class="filter-btn" data-filter="mobile-desktop">Mobile &amp; Desktop</button>
+          <button class="filter-btn" data-filter="scraping-data">Scraping, Data &amp; Sync</button>
+          <button class="filter-btn" data-filter="3d-ecom">3D WebGL &amp; E-Commerce</button>
+        </div>
+        <input id="project-search" class="search-input" type="search" placeholder="Search projects or tech (e.g. .NET, Laravel, Flutter)..." aria-label="Search projects" />
       </div>
+      <div class="count-note" id="count-note">Showing 39 of 39 projects</div>
 
       <div class="grid" id="project-grid">
-        <article class="card" data-cat="voip-ai mobile-desktop web-saas">
-          <img class="card-thumb" src="assets/portfolio/1-voip-ai-crm-saas.jpg" alt="Multi-Tenant VoIP & AI CRM SaaS + Softphones" loading="lazy" />
+        <article class="card" data-cat="voip-ai web-saas" data-search="zingdial multi-tenant voip &amp; ai crm saas flagship • voip • ai voice enterprise cloud telephony &amp; crm platform (.net 9 + blazor + sql server, 50+ entities) with telnyx call control, openai voice agents, dual-channel recording/transcription, powerdialer, stripe credit metering, crm leads/calendar/classifiers &amp; fcm pushes. .net 9 blazor telnyx openai stripe sql server">
+          <img class="card-thumb" src="assets/portfolio/1-voip-ai-crm-saas.jpg" alt="ZingDial Multi-Tenant VoIP &amp; AI CRM SaaS" loading="lazy" />
           <div class="card-body">
             <div>
-              <div class="card-kicker">Flagship • VoIP • AI Voice • Cross-Platform</div>
-              <h3>Multi-Tenant VoIP &amp; AI CRM SaaS + Mobile &amp; Desktop Softphones</h3>
-              <p>Cloud telephony &amp; CRM platform (.NET 9 + Blazor + SQL Server) with Telnyx Call Control, OpenAI voice agents, dual-channel recording/transcription, PowerDialer, Stripe credit metering, and FCM wakeups—paired with React Native (WebRTC + Baresip JNI) and C++/Qt6 custom SIP/RTP softphones.</p>
+              <div class="card-kicker">Flagship • VoIP • AI Voice</div>
+              <h3>ZingDial Multi-Tenant VoIP &amp; AI CRM SaaS</h3>
+              <p>Enterprise cloud telephony &amp; CRM platform (.NET 9 + Blazor + SQL Server, 50+ entities) with Telnyx Call Control, OpenAI voice agents, dual-channel recording/transcription, PowerDialer, Stripe credit metering, CRM Leads/Calendar/Classifiers &amp; FCM pushes.</p>
             </div>
-            <div class="tags"><span class="tag">.NET 9</span><span class="tag">Blazor</span><span class="tag">React Native</span><span class="tag">Qt6 / C++</span><span class="tag">Telnyx</span><span class="tag">OpenAI</span></div>
+            <div class="tags"><span class="tag">.NET 9</span><span class="tag">Blazor</span><span class="tag">Telnyx</span><span class="tag">OpenAI</span><span class="tag">Stripe</span><span class="tag">SQL Server</span></div>
           </div>
         </article>
-
-        <article class="card" data-cat="scraping-data web-saas">
-          <img class="card-thumb" src="assets/portfolio/2-auto-auction-live-bidding.jpg" alt="Real-Time Auto Auction & Live Bidding Engine" loading="lazy" />
+        <article class="card" data-cat="voip-ai mobile-desktop" data-search="zoiperlike mobile voip softphone (rn / baresip) flagship • mobile voip hybrid 3-engine react native/expo 54 android softphone combining telnyx webrtc verto, multi-session legacy sip/wss, and native c++/jni baresip—with fcm lockscreen wakeup, multi-call add/swap, in-app recording playback &amp; qvga support. expo / rn 0.81 telnyx webrtc baresip jni kotlin fcm">
+          <img class="card-thumb" src="assets/portfolio/25-zoiperlike-mobile-softphone.svg" alt="ZoiperLike Mobile VoIP Softphone (RN / Baresip)" loading="lazy" />
           <div class="card-body">
             <div>
-              <div class="card-kicker">Flagship • Real-Time • Scraping • Cloud Media</div>
-              <h3>Auto Auction Platform &amp; Real-Time Live Bidding Engine</h3>
-              <p>Laravel 10 + MySQL/Redis auction portal with Stripe 3DS deposit holds, GPT-4o Vision Title AI, NMVTIS/Hiscox compliance &amp; PyMuPDF DMV forms—paired with a Node.js/Socket.IO + Puppeteer Stealth 9-gate live bidding engine, .NET 9 Cloudflare R2 sync, FastAPI IAAI intelligence &amp; Chatwoot.</p>
+              <div class="card-kicker">Flagship • Mobile VoIP</div>
+              <h3>ZoiperLike Mobile VoIP Softphone (RN / Baresip)</h3>
+              <p>Hybrid 3-engine React Native/Expo 54 Android softphone combining Telnyx WebRTC Verto, multi-session Legacy SIP/WSS, and native C++/JNI Baresip—with FCM lockscreen wakeup, multi-call Add/Swap, in-app recording playback &amp; QVGA support.</p>
             </div>
-            <div class="tags"><span class="tag">Laravel 10</span><span class="tag">Node.js</span><span class="tag">Puppeteer</span><span class="tag">Cloudflare R2</span><span class="tag">FastAPI</span><span class="tag">Stripe</span></div>
+            <div class="tags"><span class="tag">Expo / RN 0.81</span><span class="tag">Telnyx WebRTC</span><span class="tag">Baresip JNI</span><span class="tag">Kotlin</span><span class="tag">FCM</span></div>
           </div>
         </article>
-
-        <article class="card" data-cat="web-saas 3d-ecom">
-          <img class="card-thumb" src="assets/portfolio/3-construction-portal-360-tours.jpg" alt="Construction Portal & 360° WebGL Virtual Tours" loading="lazy" />
+        <article class="card" data-cat="voip-ai mobile-desktop" data-search="zoiperlike desktop softphone (c++17 / qt6 qml) flagship • desktop voip cross-platform desktop softphone with a proprietary from-scratch c++17 sip/rtp/g.711/stun/tls engine, zingdial auto-sync, dynamic caller id (p-asserted-identity), wav recording, blind transfer (refer), conference &amp; rtl. c++17 qt 6.8 qml sip / rtp sqlite cmake">
+          <img class="card-thumb" src="assets/portfolio/26-zoiperlike-desktop-softphone.svg" alt="ZoiperLike Desktop Softphone (C++17 / Qt6 QML)" loading="lazy" />
           <div class="card-body">
             <div>
-              <div class="card-kicker">Flagship • Construction Tech • 360° WebGL</div>
-              <h3>Construction Operations Hub, Encrypted Loans &amp; 360° Virtual Tours</h3>
-              <p>Laravel 10 operations hub + React 19 SPA (72+ California city ADU regulation pages), Meta Pixel + server-side CAPI deduplication, AES-256 encrypted loan intake with zero-attachment PIN-locked broker portals, self-hosted WhatsApp Web gateway, and Three.js 360° cubemap walkthroughs.</p>
+              <div class="card-kicker">Flagship • Desktop VoIP</div>
+              <h3>ZoiperLike Desktop Softphone (C++17 / Qt6 QML)</h3>
+              <p>Cross-platform desktop softphone with a proprietary from-scratch C++17 SIP/RTP/G.711/STUN/TLS engine, ZingDial auto-sync, dynamic Caller ID (P-Asserted-Identity), WAV recording, blind transfer (REFER), conference &amp; RTL.</p>
             </div>
-            <div class="tags"><span class="tag">Laravel 10</span><span class="tag">React 19</span><span class="tag">TypeScript</span><span class="tag">Three.js</span><span class="tag">Meta CAPI</span><span class="tag">Docker</span></div>
+            <div class="tags"><span class="tag">C++17</span><span class="tag">Qt 6.8 QML</span><span class="tag">SIP / RTP</span><span class="tag">SQLite</span><span class="tag">CMake</span></div>
           </div>
         </article>
-
-        <article class="card" data-cat="voip-ai scraping-data">
-          <img class="card-thumb" src="assets/portfolio/4-ai-financial-trading.jpg" alt="AI Financial Intelligence & Auto-Trading Platform" loading="lazy" />
+        <article class="card" data-cat="web-saas scraping-data" data-search="revvbid auto auction web platform flagship • auto auctions high-traffic laravel 10 + mysql 8 + redis 7 vehicle auction platform (95 models, 74 services, 83 commands) featuring copart csv ingestion, stripe 3ds deposit holds, gpt-4o vision title ai, nmvtis/hiscox compliance &amp; 11+ legal pdf workflows. laravel 10 mysql 8 redis stripe 3ds gpt-4o vision traefik">
+          <img class="card-thumb" src="assets/portfolio/2-auto-auction-live-bidding.jpg" alt="RevvBid Auto Auction Web Platform" loading="lazy" />
           <div class="card-body">
             <div>
-              <div class="card-kicker">Flagship • Fintech • AI • Algorithmic Trading</div>
-              <h3>AI Financial News Intelligence &amp; Auto-Trading Platform</h3>
-              <p>.NET 9 Clean Architecture + Python pipelines scraping Seeking Alpha, ZeroHedge, and analyst picks via rotating proxies, scoring breaking news with OpenAI &amp; Anthropic Claude, executing risk-checked trades via Alpaca API, and streaming live alerts via SignalR + Hangfire.</p>
+              <div class="card-kicker">Flagship • Auto Auctions</div>
+              <h3>RevvBid Auto Auction Web Platform</h3>
+              <p>High-traffic Laravel 10 + MySQL 8 + Redis 7 vehicle auction platform (95 models, 74 services, 83 commands) featuring Copart CSV ingestion, Stripe 3DS deposit holds, GPT-4o Vision Title AI, NMVTIS/Hiscox compliance &amp; 11+ legal PDF workflows.</p>
             </div>
-            <div class="tags"><span class="tag">.NET 9</span><span class="tag">OpenAI</span><span class="tag">Claude</span><span class="tag">Alpaca</span><span class="tag">Hangfire</span><span class="tag">SignalR</span></div>
+            <div class="tags"><span class="tag">Laravel 10</span><span class="tag">MySQL 8</span><span class="tag">Redis</span><span class="tag">Stripe 3DS</span><span class="tag">GPT-4o Vision</span><span class="tag">Traefik</span></div>
           </div>
         </article>
-
-        <article class="card" data-cat="web-saas">
-          <img class="card-thumb" src="assets/portfolio/5-industrial-facility-erp.jpg" alt="13-Stage Industrial Facility ERP & Contractor Portal" loading="lazy" />
+        <article class="card" data-cat="scraping-data web-saas" data-search="revvbid real-time live bidding engine flagship • real-time bidding node.js/express 5 + socket.io 4.8 + puppeteer stealth copart solace websocket proxy featuring a 9-gate live bid safety pipeline, bidledger, automated prebids/counterbids, sqlite wal webhook replay &amp; nmvtis/hiscox runners. node.js socket.io puppeteer stealth sqlite wal react 18">
+          <img class="card-thumb" src="assets/portfolio/27-revvbid-live-bidding-engine.svg" alt="RevvBid Real-Time Live Bidding Engine" loading="lazy" />
           <div class="card-body">
             <div>
-              <div class="card-kicker">Flagship • Enterprise ERP • Workflow</div>
-              <h3>13-Stage Industrial Facility ERP &amp; Contractor Portal</h3>
-              <p>End-to-end rug restoration facility ERP built on Laravel 12, Inertia v2, React 19, and Tailwind v4—featuring 33+ domain services, QR/barcode tracking, live stain/repair stage timers, photo inspections, custom estimates, Stripe billing, chemical alerts, and real-time Socket.IO updates.</p>
+              <div class="card-kicker">Flagship • Real-Time Bidding</div>
+              <h3>RevvBid Real-Time Live Bidding Engine</h3>
+              <p>Node.js/Express 5 + Socket.IO 4.8 + Puppeteer Stealth Copart Solace WebSocket proxy featuring a 9-gate live bid safety pipeline, BidLedger, automated prebids/counterbids, SQLite WAL webhook replay &amp; NMVTIS/Hiscox runners.</p>
+            </div>
+            <div class="tags"><span class="tag">Node.js</span><span class="tag">Socket.IO</span><span class="tag">Puppeteer Stealth</span><span class="tag">SQLite WAL</span><span class="tag">React 18</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="scraping-data voip-ai" data-search="revvbid iaai vehicle intelligence system flagship • vehicle intelligence 10-module python fastapi iaai intelligence platform with imperva-aware playwright session pooling, dual-id normalization, 4-channel masked-vin unmasking, offline node.js vin sidecar, yolo11 damage scoring, fastmcp &amp; mysql bridge. fastapi playwright node vin sidecar yolo11 fastmcp">
+          <img class="card-thumb" src="assets/portfolio/28-revvbid-iaai-intelligence.svg" alt="RevvBid IAAI Vehicle Intelligence System" loading="lazy" />
+          <div class="card-body">
+            <div>
+              <div class="card-kicker">Flagship • Vehicle Intelligence</div>
+              <h3>RevvBid IAAI Vehicle Intelligence System</h3>
+              <p>10-module Python FastAPI IAAI intelligence platform with Imperva-aware Playwright session pooling, Dual-ID normalization, 4-channel masked-VIN unmasking, offline Node.js VIN sidecar, YOLO11 damage scoring, FastMCP &amp; MySQL bridge.</p>
+            </div>
+            <div class="tags"><span class="tag">FastAPI</span><span class="tag">Playwright</span><span class="tag">Node VIN Sidecar</span><span class="tag">YOLO11</span><span class="tag">FastMCP</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="scraping-data web-saas" data-search="copartsyncer cloudflare r2 media pipeline &amp; monitor cloud media pipeline .net 9 asp.net core media sync service authenticating via hmac-sha256 to laravel manifests, streaming copart lot images to cloudflare r2 (awssdk.s3), pruning expired assets &amp; monitored by a .net 8 keep-alive daemon. .net 9 cloudflare r2 awssdk.s3 hmac-sha256 .net 8">
+          <img class="card-thumb" src="assets/portfolio/29-copartsyncer-r2-uploader.svg" alt="CopartSyncer Cloudflare R2 Media Pipeline &amp; Monitor" loading="lazy" />
+          <div class="card-body">
+            <div>
+              <div class="card-kicker">Cloud Media Pipeline</div>
+              <h3>CopartSyncer Cloudflare R2 Media Pipeline &amp; Monitor</h3>
+              <p>.NET 9 ASP.NET Core media sync service authenticating via HMAC-SHA256 to Laravel manifests, streaming Copart lot images to Cloudflare R2 (AWSSDK.S3), pruning expired assets &amp; monitored by a .NET 8 keep-alive daemon.</p>
+            </div>
+            <div class="tags"><span class="tag">.NET 9</span><span class="tag">Cloudflare R2</span><span class="tag">AWSSDK.S3</span><span class="tag">HMAC-SHA256</span><span class="tag">.NET 8</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="web-saas" data-search="lumina construction operations hub &amp; loan portal flagship • construction tech laravel 10 operations hub (luminaconstructionla.com) with jobs &amp; whatsapp field ops, ai design studio, gps+ip remote contract signing, 146+ socal seo pages, and aes-256 encrypted loan applications with zero-attachment 6-digit pin broker unlock. laravel 10 aes-256 loans dompdf docker / traefik mysql">
+          <img class="card-thumb" src="assets/portfolio/3-construction-portal-360-tours.jpg" alt="Lumina Construction Operations Hub &amp; Loan Portal" loading="lazy" />
+          <div class="card-body">
+            <div>
+              <div class="card-kicker">Flagship • Construction Tech</div>
+              <h3>Lumina Construction Operations Hub &amp; Loan Portal</h3>
+              <p>Laravel 10 operations hub (luminaconstructionla.com) with Jobs &amp; WhatsApp field ops, AI Design Studio, GPS+IP remote contract signing, 146+ SoCal SEO pages, and AES-256 encrypted Loan Applications with zero-attachment 6-digit PIN broker unlock.</p>
+            </div>
+            <div class="tags"><span class="tag">Laravel 10</span><span class="tag">AES-256 Loans</span><span class="tag">DomPDF</span><span class="tag">Docker / Traefik</span><span class="tag">MySQL</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="web-saas scraping-data" data-search="peakadu / lcg react 19 spa &amp; meta capi engine flagship • spa &amp; attribution 532-route react 19 + typescript + vite spa featuring 72 california city adu regulation pages, 95 floor plans, browser + graph api v19 meta conversions api (capi) sha-256 deduplication, and dual lead sync to lumina &amp; zingdial. react 19 typescript meta pixel + capi node.js vite 8">
+          <img class="card-thumb" src="assets/portfolio/30-peakadu-react-capi.svg" alt="PeakADU / LCG React 19 SPA &amp; Meta CAPI Engine" loading="lazy" />
+          <div class="card-body">
+            <div>
+              <div class="card-kicker">Flagship • SPA &amp; Attribution</div>
+              <h3>PeakADU / LCG React 19 SPA &amp; Meta CAPI Engine</h3>
+              <p>532-route React 19 + TypeScript + Vite SPA featuring 72 California city ADU regulation pages, 95 floor plans, browser + Graph API v19 Meta Conversions API (CAPI) SHA-256 deduplication, and dual lead sync to Lumina &amp; ZingDial.</p>
+            </div>
+            <div class="tags"><span class="tag">React 19</span><span class="tag">TypeScript</span><span class="tag">Meta Pixel + CAPI</span><span class="tag">Node.js</span><span class="tag">Vite 8</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="3d-ecom" data-search="my360 &amp; rg probuilders 360° webgl virtual tours flagship • 3d webgl three.js boxgeometry 360° cubemap walkthrough viewer + 2d elevation plan viewer with 3d→2d projected room hotspots, light/dark finish toggles, pymupdf architectural blueprint logo redactor &amp; incremental asset sync pipeline. three.js react 19 pymupdf webgl 360° python">
+          <img class="card-thumb" src="assets/portfolio/31-my360-webgl-tours.svg" alt="my360 &amp; RG ProBuilders 360° WebGL Virtual Tours" loading="lazy" />
+          <div class="card-body">
+            <div>
+              <div class="card-kicker">Flagship • 3D WebGL</div>
+              <h3>my360 &amp; RG ProBuilders 360° WebGL Virtual Tours</h3>
+              <p>Three.js BoxGeometry 360° cubemap walkthrough viewer + 2D elevation plan viewer with 3D→2D projected room hotspots, Light/Dark finish toggles, PyMuPDF architectural blueprint logo redactor &amp; incremental asset sync pipeline.</p>
+            </div>
+            <div class="tags"><span class="tag">Three.js</span><span class="tag">React 19</span><span class="tag">PyMuPDF</span><span class="tag">WebGL 360°</span><span class="tag">Python</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="voip-ai scraping-data" data-search="seeking alpha &amp; cramer ai auto-trading platform flagship • fintech ai .net clean architecture + python intelligence engine scraping seeking alpha, zerohedge &amp; jim cramer picks via rotating proxies, evaluating breaking news with openai &amp; claude, executing risk-checked alpaca trades &amp; streaming live signalr alerts. .net 9 openai + claude alpaca api hangfire signalr">
+          <img class="card-thumb" src="assets/portfolio/4-ai-financial-trading.jpg" alt="Seeking Alpha &amp; Cramer AI Auto-Trading Platform" loading="lazy" />
+          <div class="card-body">
+            <div>
+              <div class="card-kicker">Flagship • Fintech AI</div>
+              <h3>Seeking Alpha &amp; Cramer AI Auto-Trading Platform</h3>
+              <p>.NET Clean Architecture + Python intelligence engine scraping Seeking Alpha, ZeroHedge &amp; Jim Cramer picks via rotating proxies, evaluating breaking news with OpenAI &amp; Claude, executing risk-checked Alpaca trades &amp; streaming live SignalR alerts.</p>
+            </div>
+            <div class="tags"><span class="tag">.NET 9</span><span class="tag">OpenAI + Claude</span><span class="tag">Alpaca API</span><span class="tag">Hangfire</span><span class="tag">SignalR</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="voip-ai scraping-data" data-search="zerohedge ai financial digest platform (python + .net 9) fintech ai • scraping dual v1 python (fastapi/playwright) and v2 .net 9 clean architecture (cqrs/hangfire) financial news aggregator generating 24h/1w/1m trader-persona ai market outlooks via openai &amp; claude for email subscribers. .net 9 cqrs fastapi playwright openai + claude hangfire">
+          <img class="card-thumb" src="assets/portfolio/32-zerohedge-ai-digest.svg" alt="ZeroHedge AI Financial Digest Platform (Python + .NET 9)" loading="lazy" />
+          <div class="card-body">
+            <div>
+              <div class="card-kicker">Fintech AI • Scraping</div>
+              <h3>ZeroHedge AI Financial Digest Platform (Python + .NET 9)</h3>
+              <p>Dual V1 Python (FastAPI/Playwright) and V2 .NET 9 Clean Architecture (CQRS/Hangfire) financial news aggregator generating 24h/1w/1m trader-persona AI market outlooks via OpenAI &amp; Claude for email subscribers.</p>
+            </div>
+            <div class="tags"><span class="tag">.NET 9 CQRS</span><span class="tag">FastAPI</span><span class="tag">Playwright</span><span class="tag">OpenAI + Claude</span><span class="tag">Hangfire</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="web-saas" data-search="factoryapp — 13-stage rug facility erp flagship • industrial erp full 13-stage rug cleaning &amp; restoration erp built on laravel 12, inertia v2, react 19 &amp; tailwind v4—33+ domain services, qr/barcode tracking, live stain/repair timers, photo inspections, custom estimates, contractor portal, stripe &amp; socket.io. laravel 12 inertia v2 react 19 socket.io stripe">
+          <img class="card-thumb" src="assets/portfolio/5-industrial-facility-erp.jpg" alt="FactoryApp — 13-Stage Rug Facility ERP" loading="lazy" />
+          <div class="card-body">
+            <div>
+              <div class="card-kicker">Flagship • Industrial ERP</div>
+              <h3>FactoryApp — 13-Stage Rug Facility ERP</h3>
+              <p>Full 13-stage rug cleaning &amp; restoration ERP built on Laravel 12, Inertia v2, React 19 &amp; Tailwind v4—33+ domain services, QR/barcode tracking, live stain/repair timers, photo inspections, custom estimates, contractor portal, Stripe &amp; Socket.IO.</p>
             </div>
             <div class="tags"><span class="tag">Laravel 12</span><span class="tag">Inertia v2</span><span class="tag">React 19</span><span class="tag">Socket.IO</span><span class="tag">Stripe</span></div>
           </div>
         </article>
-
-        <article class="card" data-cat="mobile-desktop web-saas">
-          <img class="card-thumb" src="assets/portfolio/9-devanza-salon-marketplace.svg" alt="Devanza Beauty Salon Marketplace & Mobile App" loading="lazy" />
+        <article class="card" data-cat="mobile-desktop web-saas" data-search="devanza beauty salon marketplace &amp; mobile app flagship • multi-portal saas .net 10 clean architecture api (29 controllers, mediatr, fluentvalidation, mapster, signalr, google oauth, zammad support), 3 react 18/ts portals (owner, staff, superadmin with fullcalendar/leaflet), and expo rn customer app. .net 10 react 18 expo rn signalr zammad">
+          <img class="card-thumb" src="assets/portfolio/9-devanza-salon-marketplace.svg" alt="Devanza Beauty Salon Marketplace &amp; Mobile App" loading="lazy" />
           <div class="card-body">
             <div>
-              <div class="card-kicker">Flagship • Multi-Portal Marketplace • Mobile</div>
+              <div class="card-kicker">Flagship • Multi-Portal SaaS</div>
               <h3>Devanza Beauty Salon Marketplace &amp; Mobile App</h3>
-              <p>.NET 10 Clean Architecture API (29 controllers, EF Core 10, MediatR, FluentValidation, Mapster, SignalR, Google OAuth, Zammad omnichannel support), 3 React 18/TS portals (Owner, Staff, SuperAdmin with FullCalendar/Leaflet), and Expo React Native customer app with AR/EN i18n.</p>
+              <p>.NET 10 Clean Architecture API (29 controllers, MediatR, FluentValidation, Mapster, SignalR, Google OAuth, Zammad support), 3 React 18/TS portals (Owner, Staff, SuperAdmin with FullCalendar/Leaflet), and Expo RN customer app.</p>
             </div>
             <div class="tags"><span class="tag">.NET 10</span><span class="tag">React 18</span><span class="tag">Expo RN</span><span class="tag">SignalR</span><span class="tag">Zammad</span></div>
           </div>
         </article>
-
-        <article class="card" data-cat="voip-ai">
+        <article class="card" data-cat="voip-ai" data-search="language-flip ai language video generator api flagship • ai video api asp.net core 9 api generating 27+ language vocabulary learning videos using openai gpt-4, json2video parallel azure neural tts scenes, polly retries &amp; local ffmpegcore intro/outro merging—containerized with docker &amp; ghcr ci/cd. .net 9 openai json2video ffmpegcore docker">
           <img class="card-thumb" src="assets/portfolio/10-language-flip-ai-video.svg" alt="Language-Flip AI Language Video Generator API" loading="lazy" />
           <div class="card-body">
             <div>
-              <div class="card-kicker">Flagship • AI Media • Video Automation</div>
-              <h3>Language-Flip AI Video Generator API</h3>
-              <p>ASP.NET Core 9 API automating 27+ language vocabulary learning videos using OpenAI GPT-4, Json2Video parallel Azure Neural TTS scenes, Polly HTTP resilience, and local FFMpegCore intro/outro merging—containerized with Docker &amp; GitHub Actions GHCR CI/CD.</p>
+              <div class="card-kicker">Flagship • AI Video API</div>
+              <h3>Language-Flip AI Language Video Generator API</h3>
+              <p>ASP.NET Core 9 API generating 27+ language vocabulary learning videos using OpenAI GPT-4, Json2Video parallel Azure Neural TTS scenes, Polly retries &amp; local FFMpegCore intro/outro merging—containerized with Docker &amp; GHCR CI/CD.</p>
             </div>
-            <div class="tags"><span class="tag">.NET 9</span><span class="tag">OpenAI</span><span class="tag">Json2Video</span><span class="tag">FFmpeg</span><span class="tag">Docker</span></div>
+            <div class="tags"><span class="tag">.NET 9</span><span class="tag">OpenAI</span><span class="tag">Json2Video</span><span class="tag">FFMpegCore</span><span class="tag">Docker</span></div>
           </div>
         </article>
-
-        <article class="card" data-cat="mobile-desktop">
-          <img class="card-thumb" src="assets/portfolio/6-flutter-pos-cloud-sync.jpg" alt="StoreSystem Offline-First Flutter POS & Cloud Sync" loading="lazy" />
+        <article class="card" data-cat="mobile-desktop" data-search="storesystem offline-first flutter pos &amp; .net 9 sync flagship • mobile pos offline-first flutter mobile pos &amp; inventory suite with hive local storage, thermal receipt printing, cash/debt books, customer &amp; supplier invoices, synced to a dockerized .net 9 + pomelo mysql cloud backup &amp; sync api. flutter hive offline .net 9 mysql thermal print">
+          <img class="card-thumb" src="assets/portfolio/6-flutter-pos-cloud-sync.jpg" alt="StoreSystem Offline-First Flutter POS &amp; .NET 9 Sync" loading="lazy" />
           <div class="card-body">
             <div>
-              <div class="card-kicker">Flagship • Offline-First Retail POS</div>
-              <h3>StoreSystem Flutter POS &amp; .NET 9 Cloud Sync</h3>
-              <p>Offline-first Flutter mobile POS and inventory suite with Hive local storage, thermal receipt printing, cash/debt books, customer &amp; supplier invoices, and stock movements—synced to a Dockerized .NET 9 + Pomelo MySQL backup &amp; sync API.</p>
+              <div class="card-kicker">Flagship • Mobile POS</div>
+              <h3>StoreSystem Offline-First Flutter POS &amp; .NET 9 Sync</h3>
+              <p>Offline-first Flutter mobile POS &amp; inventory suite with Hive local storage, thermal receipt printing, cash/debt books, customer &amp; supplier invoices, synced to a Dockerized .NET 9 + Pomelo MySQL cloud backup &amp; sync API.</p>
             </div>
             <div class="tags"><span class="tag">Flutter</span><span class="tag">Hive Offline</span><span class="tag">.NET 9</span><span class="tag">MySQL</span><span class="tag">Thermal Print</span></div>
           </div>
         </article>
-
-        <article class="card" data-cat="voip-ai web-saas">
-          <img class="card-thumb" src="assets/portfolio/7-omnichannel-whatsapp-crm.jpg" alt="Lapis Omnichannel WhatsApp CRM & Gold Jewelry Invoicing" loading="lazy" />
+        <article class="card" data-cat="voip-ai web-saas" data-search="lapis whatsapp/twilio crm &amp; campaign dashboard flagship • omnichannel crm .net 8 sql server + twilio omnichannel backend (campaigns, chatbot, agent conversation assignment, templates, serilog middleware) paired with a react 18 + tailwind + recharts crm dashboard. .net 8 twilio react 18 whatsapp sql server">
+          <img class="card-thumb" src="assets/portfolio/7-omnichannel-whatsapp-crm.jpg" alt="Lapis WhatsApp/Twilio CRM &amp; Campaign Dashboard" loading="lazy" />
           <div class="card-body">
             <div>
-              <div class="card-kicker">Flagship • Omnichannel CRM • Jewelry</div>
-              <h3>Lapis WhatsApp/Twilio CRM &amp; Gold Jewelry Invoicing</h3>
-              <p>.NET 8 Twilio/WhatsApp backend (campaigns, chatbot, agent assignment, templates) paired with a React 18 CRM dashboard and Arabic gold jewelry maintenance receipt apps (<code>gold-app</code> / <code>gold-inv-app</code>) with digital customer signatures.</p>
+              <div class="card-kicker">Flagship • Omnichannel CRM</div>
+              <h3>Lapis WhatsApp/Twilio CRM &amp; Campaign Dashboard</h3>
+              <p>.NET 8 SQL Server + Twilio omnichannel backend (campaigns, chatbot, agent conversation assignment, templates, Serilog middleware) paired with a React 18 + Tailwind + Recharts CRM dashboard.</p>
             </div>
             <div class="tags"><span class="tag">.NET 8</span><span class="tag">Twilio</span><span class="tag">React 18</span><span class="tag">WhatsApp</span><span class="tag">SQL Server</span></div>
           </div>
         </article>
-
-        <article class="card" data-cat="voip-ai scraping-data">
-          <img class="card-thumb" src="assets/portfolio/8-ai-transcriber-db-sync.jpg" alt="WhisperExt Real-Time AI Chrome Tab Transcriber" loading="lazy" />
+        <article class="card" data-cat="web-saas" data-search="gold jewelry maintenance &amp; digital signature apps retail • digital signatures multi-branch arabic gold &amp; jewelry maintenance receipt apps (gold-app &amp; gold-inv-app) built with react 18, tailwind css, interactive customer signature capture &amp; instant html-to-image receipt export. react 18 tailwind css signature pad html-to-image">
+          <img class="card-thumb" src="assets/portfolio/33-gold-jewelry-invoicing.svg" alt="Gold Jewelry Maintenance &amp; Digital Signature Apps" loading="lazy" />
           <div class="card-body">
             <div>
-              <div class="card-kicker">Speech AI • Chrome MV3 Extension</div>
-              <h3>WhisperExt Real-Time Chrome Tab Audio Transcriber</h3>
-              <p>Chrome Manifest V3 side-panel extension streaming live browser tab audio over WebSockets to a Python FastAPI + <code>faster-whisper</code> + PyTorch/FFmpeg transcription server (plus WebSpeech offline mode across v1–v4 releases).</p>
+              <div class="card-kicker">Retail • Digital Signatures</div>
+              <h3>Gold Jewelry Maintenance &amp; Digital Signature Apps</h3>
+              <p>Multi-branch Arabic gold &amp; jewelry maintenance receipt apps (gold-app &amp; gold-inv-app) built with React 18, Tailwind CSS, interactive customer signature capture &amp; instant html-to-image receipt export.</p>
             </div>
-            <div class="tags"><span class="tag">Chrome MV3</span><span class="tag">FastAPI</span><span class="tag">Faster-Whisper</span><span class="tag">PyTorch</span><span class="tag">WebSockets</span></div>
+            <div class="tags"><span class="tag">React 18</span><span class="tag">Tailwind CSS</span><span class="tag">Signature Pad</span><span class="tag">html-to-image</span></div>
           </div>
         </article>
-
-        <article class="card" data-cat="3d-ecom">
-          <img class="card-thumb" src="assets/portfolio/11-charcoalstacks-3d.svg" alt="CharcoalStacks 3D WebGL Stockpile Sculptor" loading="lazy" />
+        <article class="card" data-cat="voip-ai" data-search="goldscan3d multi-number twilio ivr &amp; bulk sms suite flagship • cloud telephony laravel 8 multi-number twilio call center handling twiml ivr routing, agent dialing, voicemail recording &amp; transcription, threaded 2-way sms inbox with pusher live updates, and scheduled bulk sms campaigns with opt-out sync. laravel 8 twilio sdk pusher excel / csv">
+          <img class="card-thumb" src="assets/portfolio/13-twilio-ivr-callcenter.svg" alt="GoldScan3D Multi-Number Twilio IVR &amp; Bulk SMS Suite" loading="lazy" />
           <div class="card-body">
             <div>
-              <div class="card-kicker">3D WebGL • Geospatial</div>
-              <h3>CharcoalStacks 3D Stockpile Sculptor &amp; Yard Editor</h3>
-              <p>Interactive 250×100 yard 3D stockpile sculpting web app built with React 18, Three.js (<code>@react-three/fiber</code>, <code>drei</code>, simplex noise), and Leaflet Draw map overlays backed by a .NET 9 JWT persistence API.</p>
-            </div>
-            <div class="tags"><span class="tag">Three.js / R3F</span><span class="tag">Leaflet</span><span class="tag">React 18</span><span class="tag">.NET 9</span></div>
-          </div>
-        </article>
-
-        <article class="card" data-cat="scraping-data web-saas">
-          <img class="card-thumb" src="assets/portfolio/12-seo-geo-heatmap.svg" alt="Local SEO Google Maps Geo-Grid Heatmap & EXIF Geotagger" loading="lazy" />
-          <div class="card-body">
-            <div>
-              <div class="card-kicker">Local SEO • Geospatial SaaS</div>
-              <h3>Google Maps Geo-Grid Heatmap &amp; EXIF/IPTC Geotagger</h3>
-              <p>Laravel SaaS tool generating Google Maps local ranking geo-grid heatmaps with daily quotas and points billing, plus binary EXIF/IPTC GPS photo geotagging via PHP Exif Library (PEL) and external site crawler APIs.</p>
-            </div>
-            <div class="tags"><span class="tag">Laravel 8</span><span class="tag">Google Maps</span><span class="tag">EXIF / IPTC</span><span class="tag">Local SEO</span></div>
-          </div>
-        </article>
-
-        <article class="card" data-cat="voip-ai">
-          <img class="card-thumb" src="assets/portfolio/13-twilio-ivr-callcenter.svg" alt="GoldScan3D Multi-Number Twilio IVR & Bulk SMS Suite" loading="lazy" />
-          <div class="card-body">
-            <div>
-              <div class="card-kicker">Flagship • Cloud Telephony &amp; SMS</div>
+              <div class="card-kicker">Flagship • Cloud Telephony</div>
               <h3>GoldScan3D Multi-Number Twilio IVR &amp; Bulk SMS Suite</h3>
-              <p>Laravel 8 multi-number Twilio call center handling TwiML IVR routing, agent dialing, voicemail recording &amp; transcription, threaded 2-way SMS inbox with Pusher live alerts, and bulk scheduled SMS campaigns with opt-out sync &amp; Excel imports.</p>
+              <p>Laravel 8 multi-number Twilio call center handling TwiML IVR routing, agent dialing, voicemail recording &amp; transcription, threaded 2-way SMS inbox with Pusher live updates, and scheduled bulk SMS campaigns with opt-out sync.</p>
             </div>
             <div class="tags"><span class="tag">Laravel 8</span><span class="tag">Twilio SDK</span><span class="tag">Pusher</span><span class="tag">Excel / CSV</span></div>
           </div>
         </article>
-
-        <article class="card" data-cat="voip-ai web-saas">
-          <img class="card-thumb" src="assets/portfolio/14-pristine-stuey-isolar.svg" alt="PristineGreen, Stuey's Auto Clean & Isolar Service Portals" loading="lazy" />
+        <article class="card" data-cat="voip-ai web-saas" data-search="pristinegreen cleaning — ai lead extraction &amp; sms hub ai lead hub • nyc flagship flagship nyc carpet &amp; rug cleaning site on laravel 9 featuring openai gpt-4o-mini contact lead extraction, centralized twilio 2-way sms hub for sister sites, stripe payments, cloudflare turnstile &amp; multi-language seo. laravel 9 openai twilio hub stripe turnstile">
+          <img class="card-thumb" src="assets/portfolio/14-pristine-stuey-isolar.svg" alt="PristineGreen Cleaning — AI Lead Extraction &amp; SMS Hub" loading="lazy" />
           <div class="card-body">
             <div>
-              <div class="card-kicker">AI Lead Hub • Client Web Portals</div>
-              <h3>PristineGreen, Stuey's Auto Clean &amp; Isolar Portals</h3>
-              <p>Production Laravel 9 client portals featuring OpenAI <code>gpt-4o-mini</code> lead extraction, centralized Twilio 2-way SMS relay hub, Stripe payment links, multi-language localization, Cloudflare Turnstile, DomPDF invoicing &amp; SEO service-area CMS.</p>
+              <div class="card-kicker">AI Lead Hub • NYC Flagship</div>
+              <h3>PristineGreen Cleaning — AI Lead Extraction &amp; SMS Hub</h3>
+              <p>Flagship NYC carpet &amp; rug cleaning site on Laravel 9 featuring OpenAI gpt-4o-mini contact lead extraction, centralized Twilio 2-way SMS hub for sister sites, Stripe payments, Cloudflare Turnstile &amp; multi-language SEO.</p>
             </div>
-            <div class="tags"><span class="tag">Laravel 9</span><span class="tag">OpenAI</span><span class="tag">Twilio</span><span class="tag">Stripe</span><span class="tag">DomPDF</span></div>
+            <div class="tags"><span class="tag">Laravel 9</span><span class="tag">OpenAI</span><span class="tag">Twilio Hub</span><span class="tag">Stripe</span><span class="tag">Turnstile</span></div>
           </div>
         </article>
-
-        <article class="card" data-cat="voip-ai scraping-data">
-          <img class="card-thumb" src="assets/portfolio/15-whatsapp-respondio.svg" alt="WhatsApp Web Gateway & Respond.io Invoice Dispatch" loading="lazy" />
+        <article class="card" data-cat="web-saas voip-ai" data-search="stuey&#x27;s green auto clean portal &amp; automated sms auto detailing • local seo laravel 9 auto interior cleaning website &amp; cms featuring service-area seo landing pages, password-gated stripe paymentintent links, dompdf invoicing &amp; 1-click callback sms syncing leads to pristinegreen. laravel 9 stripe twilio sms dompdf local seo">
+          <img class="card-thumb" src="assets/portfolio/34-stueys-green-auto-clean.svg" alt="Stuey&#x27;s Green Auto Clean Portal &amp; Automated SMS" loading="lazy" />
           <div class="card-body">
             <div>
-              <div class="card-kicker">WhatsApp Automation • Messaging API</div>
-              <h3>Self-Hosted WhatsApp Web Gateway &amp; Respond.io Invoicing</h3>
-              <p>Dockerized Node.js/Express 5 + Socket.IO + <code>whatsapp-web.js</code> gateway (<code>ilgwhtsapp</code>) forwarding group messages to Lumina CRM, plus a Laravel + Respond.io automated WhatsApp invoice dispatch portal for Joele Special Medical Co.</p>
+              <div class="card-kicker">Auto Detailing • Local SEO</div>
+              <h3>Stuey&#x27;s Green Auto Clean Portal &amp; Automated SMS</h3>
+              <p>Laravel 9 auto interior cleaning website &amp; CMS featuring service-area SEO landing pages, password-gated Stripe PaymentIntent links, DomPDF invoicing &amp; 1-click callback SMS syncing leads to PristineGreen.</p>
             </div>
-            <div class="tags"><span class="tag">Express 5</span><span class="tag">whatsapp-web.js</span><span class="tag">Laravel</span><span class="tag">Respond.io</span><span class="tag">Docker</span></div>
+            <div class="tags"><span class="tag">Laravel 9</span><span class="tag">Stripe</span><span class="tag">Twilio SMS</span><span class="tag">DomPDF</span><span class="tag">Local SEO</span></div>
           </div>
         </article>
-
-        <article class="card" data-cat="mobile-desktop scraping-data">
-          <img class="card-thumb" src="assets/portfolio/16-sql-mysql-sync.svg" alt="SQL Server to MySQL Real-Time Database Sync Engine" loading="lazy" />
+        <article class="card" data-cat="web-saas" data-search="isolar solar installation cms &amp; invoicing portal clean energy • cms &amp; billing laravel 9 solar company website, blog/service-area seo cms &amp; stripe invoicing portal structured with clean contract-based service layers (blogservice, faqservice, compressorservice, stripeservice). laravel 9 vite stripe dompdf seo cms">
+          <img class="card-thumb" src="assets/portfolio/35-isolar-solar-portal.svg" alt="Isolar Solar Installation CMS &amp; Invoicing Portal" loading="lazy" />
           <div class="card-body">
             <div>
-              <div class="card-kicker">Flagship • Enterprise DB Replication</div>
+              <div class="card-kicker">Clean Energy • CMS &amp; Billing</div>
+              <h3>Isolar Solar Installation CMS &amp; Invoicing Portal</h3>
+              <p>Laravel 9 solar company website, blog/service-area SEO CMS &amp; Stripe invoicing portal structured with clean contract-based service layers (BlogService, FaqService, CompressorService, StripeService).</p>
+            </div>
+            <div class="tags"><span class="tag">Laravel 9</span><span class="tag">Vite</span><span class="tag">Stripe</span><span class="tag">DomPDF</span><span class="tag">SEO CMS</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="voip-ai scraping-data" data-search="self-hosted whatsapp web gateway (ilgwhtsapp) self-hosted whatsapp api dockerized node.js / express 5 + socket.io + whatsapp-web.js (chromium) rest api with auto-refresh qr web ui, direct/group messaging, message deduplication &amp; real-time webhook forwarding to lumina construction. express 5 whatsapp-web.js socket.io chromium docker">
+          <img class="card-thumb" src="assets/portfolio/15-whatsapp-respondio.svg" alt="Self-Hosted WhatsApp Web Gateway (ilgwhtsapp)" loading="lazy" />
+          <div class="card-body">
+            <div>
+              <div class="card-kicker">Self-Hosted WhatsApp API</div>
+              <h3>Self-Hosted WhatsApp Web Gateway (ilgwhtsapp)</h3>
+              <p>Dockerized Node.js / Express 5 + Socket.IO + whatsapp-web.js (Chromium) REST API with auto-refresh QR web UI, direct/group messaging, message deduplication &amp; real-time webhook forwarding to Lumina Construction.</p>
+            </div>
+            <div class="tags"><span class="tag">Express 5</span><span class="tag">whatsapp-web.js</span><span class="tag">Socket.IO</span><span class="tag">Chromium</span><span class="tag">Docker</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="voip-ai web-saas" data-search="joele medical respond.io whatsapp invoice dispatch medical ops • messaging laravel web application integrating the respond.io api and cloudflare turnstile to automate whatsapp invoice notifications and customer messaging for joele special medical co. laravel respond.io api turnstile whatsapp">
+          <img class="card-thumb" src="assets/portfolio/36-joele-respondio-invoicing.svg" alt="Joele Medical Respond.io WhatsApp Invoice Dispatch" loading="lazy" />
+          <div class="card-body">
+            <div>
+              <div class="card-kicker">Medical Ops • Messaging</div>
+              <h3>Joele Medical Respond.io WhatsApp Invoice Dispatch</h3>
+              <p>Laravel web application integrating the Respond.io API and Cloudflare Turnstile to automate WhatsApp invoice notifications and customer messaging for Joele Special Medical Co.</p>
+            </div>
+            <div class="tags"><span class="tag">Laravel</span><span class="tag">Respond.io API</span><span class="tag">Turnstile</span><span class="tag">WhatsApp</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="mobile-desktop scraping-data" data-search="sql server ⇄ mysql real-time database sync engine flagship • db replication .net 8 windows forms trigger-based change-tracking apps (syncapp &amp; ows) synchronizing medical erp tables (customers, invoices, orderworks, payments, medicrep) with failed-record retry queues &amp; state persistence. c# / .net 8 winforms sql server mysql triggers">
+          <img class="card-thumb" src="assets/portfolio/16-sql-mysql-sync.svg" alt="SQL Server ⇄ MySQL Real-Time Database Sync Engine" loading="lazy" />
+          <div class="card-body">
+            <div>
+              <div class="card-kicker">Flagship • DB Replication</div>
               <h3>SQL Server ⇄ MySQL Real-Time Database Sync Engine</h3>
-              <p>.NET 8 Windows Forms trigger-based change-tracking apps (<code>Syncapp</code> / <code>ows</code>) syncing medical ERP tables (Customers, Invoices, OrderWorks, Payments, MedicRep) with failed-record retry queues and persistent sync state recovery.</p>
+              <p>.NET 8 Windows Forms trigger-based change-tracking apps (Syncapp &amp; ows) synchronizing medical ERP tables (Customers, Invoices, OrderWorks, Payments, MedicRep) with failed-record retry queues &amp; state persistence.</p>
             </div>
             <div class="tags"><span class="tag">C# / .NET 8</span><span class="tag">WinForms</span><span class="tag">SQL Server</span><span class="tag">MySQL</span><span class="tag">Triggers</span></div>
           </div>
         </article>
-
-        <article class="card" data-cat="web-saas">
-          <img class="card-thumb" src="assets/portfolio/17-multerp-saas-erp.svg" alt="Multi-Tenant Enterprise SaaS ERP Architecture" loading="lazy" />
+        <article class="card" data-cat="voip-ai scraping-data" data-search="whisperext real-time chrome tab audio transcriber speech ai • chrome mv3 chrome manifest v3 side-panel extension streaming live browser tab audio over websockets to a python fastapi + faster-whisper + pytorch/ffmpeg transcription backend (plus offline webspeech mode across v1–v4). chrome mv3 fastapi faster-whisper pytorch websockets">
+          <img class="card-thumb" src="assets/portfolio/8-ai-transcriber-db-sync.jpg" alt="WhisperExt Real-Time Chrome Tab Audio Transcriber" loading="lazy" />
           <div class="card-body">
             <div>
-              <div class="card-kicker">Flagship • Enterprise SaaS Architecture</div>
-              <h3>Multi-Tenant Enterprise SaaS ERP (MultERP)</h3>
-              <p>Comprehensive 3-tier (System / Tenant / Company) SaaS ERP architecture covering infinite Chart of Accounts, automated journal entries, VAT, multi-warehouse inventory, POS, RBAC with financial limits, and Saudi ZATCA, Salla &amp; Zid integrations.</p>
+              <div class="card-kicker">Speech AI • Chrome MV3</div>
+              <h3>WhisperExt Real-Time Chrome Tab Audio Transcriber</h3>
+              <p>Chrome Manifest V3 side-panel extension streaming live browser tab audio over WebSockets to a Python FastAPI + faster-whisper + PyTorch/FFmpeg transcription backend (plus offline WebSpeech mode across v1–v4).</p>
+            </div>
+            <div class="tags"><span class="tag">Chrome MV3</span><span class="tag">FastAPI</span><span class="tag">Faster-Whisper</span><span class="tag">PyTorch</span><span class="tag">WebSockets</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="3d-ecom" data-search="charcoalstacks 3d stockpile sculptor &amp; yard editor 3d webgl • interactive yard interactive 250×100 yard 3d stockpile sculpting web app built with react 18, three.js (@react-three/fiber, drei, simplex noise) and leaflet draw overlays backed by a .net 9 jwt persistence api. three.js / r3f leaflet react 18 .net 9">
+          <img class="card-thumb" src="assets/portfolio/11-charcoalstacks-3d.svg" alt="CharcoalStacks 3D Stockpile Sculptor &amp; Yard Editor" loading="lazy" />
+          <div class="card-body">
+            <div>
+              <div class="card-kicker">3D WebGL • Interactive Yard</div>
+              <h3>CharcoalStacks 3D Stockpile Sculptor &amp; Yard Editor</h3>
+              <p>Interactive 250×100 yard 3D stockpile sculpting web app built with React 18, Three.js (@react-three/fiber, drei, simplex noise) and Leaflet Draw overlays backed by a .NET 9 JWT persistence API.</p>
+            </div>
+            <div class="tags"><span class="tag">Three.js / R3F</span><span class="tag">Leaflet</span><span class="tag">React 18</span><span class="tag">.NET 9</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="scraping-data web-saas" data-search="google maps geo-grid heatmap &amp; exif/iptc geotagger local seo • geospatial laravel saas tool generating google maps local ranking geo-grid heatmaps with free/paid points quotas, plus binary exif/iptc gps photo geotagging via php exif library (pel) and external site crawler apis. laravel 8 google maps exif / iptc local seo">
+          <img class="card-thumb" src="assets/portfolio/12-seo-geo-heatmap.svg" alt="Google Maps Geo-Grid Heatmap &amp; EXIF/IPTC Geotagger" loading="lazy" />
+          <div class="card-body">
+            <div>
+              <div class="card-kicker">Local SEO • Geospatial</div>
+              <h3>Google Maps Geo-Grid Heatmap &amp; EXIF/IPTC Geotagger</h3>
+              <p>Laravel SaaS tool generating Google Maps local ranking geo-grid heatmaps with free/paid points quotas, plus binary EXIF/IPTC GPS photo geotagging via PHP Exif Library (PEL) and external site crawler APIs.</p>
+            </div>
+            <div class="tags"><span class="tag">Laravel 8</span><span class="tag">Google Maps</span><span class="tag">EXIF / IPTC</span><span class="tag">Local SEO</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="web-saas" data-search="multerp — 3-tier multi-tenant enterprise saas erp flagship • enterprise erp full system/tenant/company saas erp architecture covering infinite chart of accounts, automated journal entries, vat, multi-warehouse inventory, pos, granular rbac limits &amp; saudi zatca, salla &amp; zid integrations. laravel vue 3 / inertia multi-tenant zatca salla / zid">
+          <img class="card-thumb" src="assets/portfolio/17-multerp-saas-erp.svg" alt="MultERP — 3-Tier Multi-Tenant Enterprise SaaS ERP" loading="lazy" />
+          <div class="card-body">
+            <div>
+              <div class="card-kicker">Flagship • Enterprise ERP</div>
+              <h3>MultERP — 3-Tier Multi-Tenant Enterprise SaaS ERP</h3>
+              <p>Full System/Tenant/Company SaaS ERP architecture covering infinite Chart of Accounts, automated journal entries, VAT, multi-warehouse inventory, POS, granular RBAC limits &amp; Saudi ZATCA, Salla &amp; Zid integrations.</p>
             </div>
             <div class="tags"><span class="tag">Laravel</span><span class="tag">Vue 3 / Inertia</span><span class="tag">Multi-Tenant</span><span class="tag">ZATCA</span><span class="tag">Salla / Zid</span></div>
           </div>
         </article>
-
-        <article class="card" data-cat="web-saas">
-          <img class="card-thumb" src="assets/portfolio/18-royal-track-shipping.svg" alt="Royal-Track Shipping & Logistics Platform" loading="lazy" />
+        <article class="card" data-cat="web-saas" data-search="royal-track shipping &amp; logistics platform logistics • full-stack full-stack shipping &amp; order fulfillment platform built with an asp.net core 8 + sql server + identity api (shippingcompany) and a react 19 + redux toolkit frontend featuring otp order confirmation flows. .net 8 react 19 redux toolkit sql server">
+          <img class="card-thumb" src="assets/portfolio/18-royal-track-shipping.svg" alt="Royal-Track Shipping &amp; Logistics Platform" loading="lazy" />
           <div class="card-body">
             <div>
-              <div class="card-kicker">Logistics • Full-Stack Web</div>
-              <h3>Royal-Track Shipping &amp; Logistics Management Platform</h3>
-              <p>End-to-end shipping order platform built with an ASP.NET Core 8 + SQL Server + Identity API (<code>ShippingCompany</code>) and a React 19 + Redux Toolkit frontend featuring OTP order confirmation flows and role-based dashboards.</p>
+              <div class="card-kicker">Logistics • Full-Stack</div>
+              <h3>Royal-Track Shipping &amp; Logistics Platform</h3>
+              <p>Full-stack shipping &amp; order fulfillment platform built with an ASP.NET Core 8 + SQL Server + Identity API (ShippingCompany) and a React 19 + Redux Toolkit frontend featuring OTP order confirmation flows.</p>
             </div>
             <div class="tags"><span class="tag">.NET 8</span><span class="tag">React 19</span><span class="tag">Redux Toolkit</span><span class="tag">SQL Server</span></div>
           </div>
         </article>
-
-        <article class="card" data-cat="web-saas">
-          <img class="card-thumb" src="assets/portfolio/19-darb-attendance-hr.svg" alt="Darb Consultation Booking & Employee Attendance HR" loading="lazy" />
+        <article class="card" data-cat="web-saas" data-search="darb consultation booking platform (.net 9 clean arch) consulting marketplace 5-project asp.net core 9 clean architecture consultation booking marketplace (core, application, infrastructure, web, admin) with consultant schedules, bookings, payments, transaction reports &amp; fluentemail smtp. .net 9 clean architecture razor mvc fluentemail">
+          <img class="card-thumb" src="assets/portfolio/19-darb-attendance-hr.svg" alt="Darb Consultation Booking Platform (.NET 9 Clean Arch)" loading="lazy" />
           <div class="card-body">
             <div>
-              <div class="card-kicker">Consulting • HR &amp; Attendance</div>
-              <h3>Darb Consultation Booking &amp; Attendance HR Systems</h3>
-              <p>5-project .NET 9 Clean Architecture consultation booking marketplace (<code>Darb</code> — client + admin portals, appointments, payments, FluentEmail) and a .NET 9 + React 18/Vite employee attendance &amp; reporting platform.</p>
+              <div class="card-kicker">Consulting Marketplace</div>
+              <h3>Darb Consultation Booking Platform (.NET 9 Clean Arch)</h3>
+              <p>5-project ASP.NET Core 9 Clean Architecture consultation booking marketplace (Core, Application, Infrastructure, Web, Admin) with consultant schedules, bookings, payments, transaction reports &amp; FluentEmail SMTP.</p>
             </div>
-            <div class="tags"><span class="tag">.NET 9</span><span class="tag">Clean Architecture</span><span class="tag">React 18</span><span class="tag">SQLite / SQL</span></div>
+            <div class="tags"><span class="tag">.NET 9</span><span class="tag">Clean Architecture</span><span class="tag">Razor MVC</span><span class="tag">FluentEmail</span></div>
           </div>
         </article>
-
-        <article class="card" data-cat="web-saas">
-          <img class="card-thumb" src="assets/portfolio/20-buraydah-hospital-lab.svg" alt="Buraydah Central Hospital Pathology Platform" loading="lazy" />
+        <article class="card" data-cat="web-saas" data-search="employee attendance &amp; hr management system hr &amp; workforce asp.net core 9 + ef core sqlite api (jwt bearer, refresh tokens, bcrypt) paired with a react 18 + vite + tailwind css dashboard for daily employee attendance tracking, notes, settings &amp; hr reports. .net 9 react 18 vite sqlite jwt refresh">
+          <img class="card-thumb" src="assets/portfolio/37-attendance-hr-system.svg" alt="Employee Attendance &amp; HR Management System" loading="lazy" />
+          <div class="card-body">
+            <div>
+              <div class="card-kicker">HR &amp; Workforce</div>
+              <h3>Employee Attendance &amp; HR Management System</h3>
+              <p>ASP.NET Core 9 + EF Core SQLite API (JWT Bearer, Refresh Tokens, BCrypt) paired with a React 18 + Vite + Tailwind CSS dashboard for daily employee attendance tracking, notes, settings &amp; HR reports.</p>
+            </div>
+            <div class="tags"><span class="tag">.NET 9</span><span class="tag">React 18</span><span class="tag">Vite</span><span class="tag">SQLite</span><span class="tag">JWT Refresh</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="web-saas" data-search="buraydah central hospital pathology lab platform healthcare • full-stack full-stack clinical pathology system combining an asp.net core 8 + ef core 8 + sql server api with a dedicated react + tailwind hospital frontend (brce) for patient records and lab analyses. .net 8 react tailwind css sql server">
+          <img class="card-thumb" src="assets/portfolio/20-buraydah-hospital-lab.svg" alt="Buraydah Central Hospital Pathology Lab Platform" loading="lazy" />
           <div class="card-body">
             <div>
               <div class="card-kicker">Healthcare • Full-Stack</div>
               <h3>Buraydah Central Hospital Pathology Lab Platform</h3>
-              <p>Full-stack clinical pathology management system combining an ASP.NET Core 8 + EF Core 8 + SQL Server API with a dedicated React + Tailwind hospital frontend (<code>BRCE</code>) for patient records and lab analyses.</p>
+              <p>Full-stack clinical pathology system combining an ASP.NET Core 8 + EF Core 8 + SQL Server API with a dedicated React + Tailwind hospital frontend (BRCE) for patient records and lab analyses.</p>
             </div>
             <div class="tags"><span class="tag">.NET 8</span><span class="tag">React</span><span class="tag">Tailwind CSS</span><span class="tag">SQL Server</span></div>
           </div>
         </article>
-
-        <article class="card" data-cat="web-saas">
+        <article class="card" data-cat="web-saas" data-search="aws welding / ndt inspector certification platform industrial certification .net 8 sql server rest api managing inspectors, courses &amp; certificates, paired with a public static certificate verification portal (awswelding.github.io) and a custom c# backup &amp; duplicate-checking cli. .net 8 sql server c# cli verification portal">
           <img class="card-thumb" src="assets/portfolio/21-aws-welding-ndt.svg" alt="AWS Welding / NDT Inspector Certification Platform" loading="lazy" />
           <div class="card-body">
             <div>
-              <div class="card-kicker">Certification • Industrial</div>
+              <div class="card-kicker">Industrial Certification</div>
               <h3>AWS Welding / NDT Inspector Certification Platform</h3>
-              <p>.NET 8 SQL Server REST API managing inspectors, courses, and certificates, paired with a public static certificate verification portal (<code>awswelding.github.io</code>) and a custom C# backup &amp; duplicate-detection CLI tool.</p>
+              <p>.NET 8 SQL Server REST API managing inspectors, courses &amp; certificates, paired with a public static certificate verification portal (awswelding.github.io) and a custom C# backup &amp; duplicate-checking CLI.</p>
             </div>
             <div class="tags"><span class="tag">.NET 8</span><span class="tag">SQL Server</span><span class="tag">C# CLI</span><span class="tag">Verification Portal</span></div>
           </div>
         </article>
-
-        <article class="card" data-cat="mobile-desktop">
-          <img class="card-thumb" src="assets/portfolio/22-electron-desktop-pos.svg" alt="Offline Arabic Desktop Inventory & Sales POS" loading="lazy" />
+        <article class="card" data-cat="mobile-desktop" data-search="arabic offline desktop inventory &amp; sales system desktop app • offline pos standalone windows portable/nsis desktop application built with electron 28 and sql.js (sqlite) for full arabic rtl inventory, products, sales, purchases, expenses, customers &amp; financial reporting. electron 28 sqlite (sql.js) windows nsis arabic rtl">
+          <img class="card-thumb" src="assets/portfolio/22-electron-desktop-pos.svg" alt="Arabic Offline Desktop Inventory &amp; Sales System" loading="lazy" />
           <div class="card-body">
             <div>
               <div class="card-kicker">Desktop App • Offline POS</div>
               <h3>Arabic Offline Desktop Inventory &amp; Sales System</h3>
-              <p>Standalone Windows portable/NSIS desktop application built with Electron 28 and <code>sql.js</code> (SQLite) for full Arabic RTL inventory, products, sales, purchases, expenses, customer accounts, and financial reporting.</p>
+              <p>Standalone Windows portable/NSIS desktop application built with Electron 28 and sql.js (SQLite) for full Arabic RTL inventory, products, sales, purchases, expenses, customers &amp; financial reporting.</p>
             </div>
             <div class="tags"><span class="tag">Electron 28</span><span class="tag">SQLite (sql.js)</span><span class="tag">Windows NSIS</span><span class="tag">Arabic RTL</span></div>
           </div>
         </article>
-
-        <article class="card" data-cat="3d-ecom">
-          <img class="card-thumb" src="assets/portfolio/23-ecommerce-shopify-salla-woo.svg" alt="Shopify OS 2.0, Salla Twig & WooCommerce Plugins" loading="lazy" />
+        <article class="card" data-cat="3d-ecom" data-search="custom shopify online store 2.0 skincare theme e-commerce • shopify bespoke shopify online store 2.0 liquid theme featuring custom hero, coming-soon, featured collections, product &amp; cart sections, json templates &amp; theme editor configurable schema. shopify liquid os 2.0 json custom sections css / js">
+          <img class="card-thumb" src="assets/portfolio/38-shopify-skincare-theme.svg" alt="Custom Shopify Online Store 2.0 Skincare Theme" loading="lazy" />
           <div class="card-body">
             <div>
-              <div class="card-kicker">E-Commerce • Themes &amp; Plugins</div>
-              <h3>Shopify OS 2.0, Salla Twig &amp; WooCommerce Plugins</h3>
-              <p>Custom Shopify Online Store 2.0 Liquid skincare theme, Salla Twig theme (<code>pluspro-theme</code>) &amp; storefront DOM customizers (<code>elsh</code>), and a custom WooCommerce PHP smart category-based shipping rate plugin (<code>zn</code>).</p>
+              <div class="card-kicker">E-Commerce • Shopify</div>
+              <h3>Custom Shopify Online Store 2.0 Skincare Theme</h3>
+              <p>Bespoke Shopify Online Store 2.0 Liquid theme featuring custom hero, coming-soon, featured collections, product &amp; cart sections, JSON templates &amp; Theme Editor configurable schema.</p>
             </div>
-            <div class="tags"><span class="tag">Shopify Liquid</span><span class="tag">Salla / Twig</span><span class="tag">WooCommerce PHP</span><span class="tag">CSS / JS</span></div>
+            <div class="tags"><span class="tag">Shopify Liquid</span><span class="tag">OS 2.0 JSON</span><span class="tag">Custom Sections</span><span class="tag">CSS / JS</span></div>
           </div>
         </article>
-
-        <article class="card" data-cat="scraping-data">
-          <img class="card-thumb" src="assets/portfolio/24-analytics-automation-tools.svg" alt="Data Analytics, Education & Automation Tools" loading="lazy" />
+        <article class="card" data-cat="3d-ecom" data-search="salla twig themes &amp; woocommerce smart shipping mena e-commerce custom salla twig theme (pluspro-theme), storefront dom customizers (elsh), and a custom wordpress/woocommerce php plugin (zn) automating category-based shipping rate selection. salla / twig woocommerce php mutationobserver rtl">
+          <img class="card-thumb" src="assets/portfolio/39-salla-woocommerce-ecom.svg" alt="Salla Twig Themes &amp; WooCommerce Smart Shipping" loading="lazy" />
           <div class="card-body">
             <div>
-              <div class="card-kicker">Analytics • Education • Automation</div>
-              <h3>Data Analytics, Education &amp; Automation Suite</h3>
-              <p>US EPA Air Quality &amp; Bridge Analytics (React D3/Recharts + Python Pandas/Seaborn), chemistry equation balancer, Arabic quiz + Python <code>python-pptx</code> generator, Almaviva Visa bot + Chrome helpers, PyMuPDF DMV form filler, Cloud Calculator, Chatwoot &amp; LibreTranslate.</p>
+              <div class="card-kicker">MENA E-Commerce</div>
+              <h3>Salla Twig Themes &amp; WooCommerce Smart Shipping</h3>
+              <p>Custom Salla Twig theme (pluspro-theme), storefront DOM customizers (elsh), and a custom WordPress/WooCommerce PHP plugin (zn) automating category-based shipping rate selection.</p>
             </div>
-            <div class="tags"><span class="tag">D3 / Recharts</span><span class="tag">Python / PyMuPDF</span><span class="tag">Chrome MV3</span><span class="tag">Chatwoot / Docker</span></div>
+            <div class="tags"><span class="tag">Salla / Twig</span><span class="tag">WooCommerce PHP</span><span class="tag">MutationObserver</span><span class="tag">RTL</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="scraping-data" data-search="us states transportation &amp; 25-year epa air quality analytics data visualization • python react 18 + d3 v7 + recharts dashboard visualizing us bridge, transit, congestion &amp; safety datasets alongside python pandas/numpy/seaborn scripts analyzing 2000–2025 richmond epa air quality data. react 18 d3 v7 / recharts python pandas seaborn">
+          <img class="card-thumb" src="assets/portfolio/40-us-states-epa-analytics.svg" alt="US States Transportation &amp; 25-Year EPA Air Quality Analytics" loading="lazy" />
+          <div class="card-body">
+            <div>
+              <div class="card-kicker">Data Visualization • Python</div>
+              <h3>US States Transportation &amp; 25-Year EPA Air Quality Analytics</h3>
+              <p>React 18 + D3 v7 + Recharts dashboard visualizing US bridge, transit, congestion &amp; safety datasets alongside Python Pandas/NumPy/Seaborn scripts analyzing 2000–2025 Richmond EPA air quality data.</p>
+            </div>
+            <div class="tags"><span class="tag">React 18</span><span class="tag">D3 v7 / Recharts</span><span class="tag">Python Pandas</span><span class="tag">Seaborn</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="scraping-data voip-ai" data-search="education sims, pdf/pptx, visa bot, builder.io &amp; devops tools • education • infra chemistry equation balancer (yl/yl2), arabic quiz + python python-pptx deck generator (min), pymupdf dmv form signer, almaviva visa bot + chrome helpers, builder.io external api portal (5.0★ upwork), cloud calc, geosaudi, chatwoot &amp; libretranslate. pymupdf / pptx builder.io chrome mv3 chatwoot / docker">
+          <img class="card-thumb" src="assets/portfolio/41-education-pdf-devops-suite.svg" alt="Education Sims, PDF/PPTX, Visa Bot, Builder.io &amp; DevOps" loading="lazy" />
+          <div class="card-body">
+            <div>
+              <div class="card-kicker">Tools • Education • Infra</div>
+              <h3>Education Sims, PDF/PPTX, Visa Bot, Builder.io &amp; DevOps</h3>
+              <p>Chemistry equation balancer (yl/yl2), Arabic quiz + Python python-pptx deck generator (min), PyMuPDF DMV form signer, Almaviva Visa bot + Chrome helpers, Builder.io external API portal (5.0★ Upwork), Cloud Calc, GeoSaudi, Chatwoot &amp; LibreTranslate.</p>
+            </div>
+            <div class="tags"><span class="tag">PyMuPDF / PPTX</span><span class="tag">Builder.io</span><span class="tag">Chrome MV3</span><span class="tag">Chatwoot / Docker</span></div>
           </div>
         </article>
       </div>
@@ -606,21 +760,37 @@
   <script>
     const buttons = document.querySelectorAll('.filter-btn');
     const cards = document.querySelectorAll('#project-grid .card');
+    const searchInput = document.getElementById('project-search');
+    const countNote = document.getElementById('count-note');
+    let activeFilter = 'all';
+
+    function applyFilters() {
+      const q = (searchInput.value || '').trim().toLowerCase();
+      let visible = 0;
+      cards.forEach(card => {
+        const cats = (card.dataset.cat || '').split(' ');
+        const text = card.dataset.search || '';
+        const catOk = activeFilter === 'all' || cats.includes(activeFilter);
+        const searchOk = !q || text.includes(q);
+        if (catOk && searchOk) {
+          card.classList.remove('hidden');
+          visible++;
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+      countNote.textContent = `Showing ${visible} of ${cards.length} projects`;
+    }
+
     buttons.forEach(btn => {
       btn.addEventListener('click', () => {
         buttons.forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
-        const filter = btn.dataset.filter;
-        cards.forEach(card => {
-          const cats = (card.dataset.cat || '').split(' ');
-          if (filter === 'all' || cats.includes(filter)) {
-            card.classList.remove('hidden');
-          } else {
-            card.classList.add('hidden');
-          }
-        });
+        activeFilter = btn.dataset.filter;
+        applyFilters();
       });
     });
+    searchInput.addEventListener('input', applyFilters);
   </script>
 </body>
 </html>
