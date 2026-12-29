@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#090e1b"/><stop offset="100%" stop-color="#141e33"/></linearGradient>
+    <radialGradient id="g1" cx="15%" cy="20%" r="50%"><stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/><stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g2" cx="85%" cy="80%" r="50%"><stop offset="0%" stop-color="#fbbf24" stop-opacity="0.18"/><stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect width="1280" height="720" fill="url(#g1)"/>
+  <rect width="1280" height="720" fill="url(#g2)"/>
+  <text x="64" y="88" fill="#f8fafc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="38" font-weight="800" letter-spacing="-0.8">Enterprise SaaS ERP, Logistics &amp; E-Commerce</text>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="600">
+    <rect x="64" y="108" width="108" height="32" rx="16" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.5"/><text x="118" y="129" fill="#bae6fd" text-anchor="middle">.NET 8/9</text>
+    <rect x="184" y="108" width="144" height="32" rx="16" fill="#1e293b" stroke="#34d399" stroke-opacity="0.5"/><text x="256" y="129" fill="#a7f3d0" text-anchor="middle">Laravel + Vue</text>
+    <rect x="340" y="108" width="108" height="32" rx="16" fill="#1e293b" stroke="#818cf8" stroke-opacity="0.5"/><text x="394" y="129" fill="#e0e7ff" text-anchor="middle">React 19</text>
+    <rect x="460" y="108" width="160" height="32" rx="16" fill="#1e293b" stroke="#fbbf24" stroke-opacity="0.5"/><text x="540" y="129" fill="#fde68a" text-anchor="middle">Shopify / Salla</text>
+  </g>
+  <!-- 4 Enterprise Modules Grid -->
+  <rect x="64" y="170" width="564" height="232" rx="18" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <text x="92" y="210" fill="#38bdf8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700">MULTI-TENANT SAAS ERP (ZATCA • SALLA • ZID)</text>
+  <text x="92" y="246" fill="#f8fafc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="800">3-Tier System / Tenant / Company</text>
+  <text x="92" y="284" fill="#94a3b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15">• Infinite Chart of Accounts, Auto Journals &amp; VAT Engine</text>
+  <text x="92" y="314" fill="#94a3b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15">• Multi-Warehouse Inventory, POS &amp; Granular RBAC Limits</text>
+  <text x="92" y="344" fill="#94a3b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15">• ZATCA E-Invoicing QR + Salla/Zid Omnichannel Sync</text>
+
+  <rect x="652" y="170" width="564" height="232" rx="18" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <text x="680" y="210" fill="#34d399" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700">SHIPPING, LOGISTICS &amp; HR PORTALS</text>
+  <text x="680" y="246" fill="#f8fafc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="800">Royal-Track • Darb • Attendance</text>
+  <text x="680" y="284" fill="#94a3b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15">• .NET 8/9 Clean Architecture + React 19 + Redux Toolkit</text>
+  <text x="680" y="314" fill="#94a3b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15">• OTP Order Confirmation, Consultation Booking &amp; HR Logs</text>
+  <text x="680" y="344" fill="#94a3b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15">• JWT Refresh Tokens, FluentEmail &amp; Role Dashboards</text>
+
+  <rect x="64" y="426" width="564" height="232" rx="18" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <text x="92" y="466" fill="#c084fc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700">HEALTHCARE &amp; INDUSTRIAL CERTIFICATION</text>
+  <text x="92" y="502" fill="#f8fafc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="800">Buraydah Hospital • AWS Welding/NDT</text>
+  <text x="92" y="540" fill="#94a3b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15">• Pathology Lab API (.NET 8) + React/Tailwind Portal</text>
+  <text x="92" y="570" fill="#94a3b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15">• NDT Inspector Certificate Verification &amp; Backup CLI</text>
+  <text x="92" y="600" fill="#94a3b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15">• US States D3/Recharts &amp; Python EPA Air Quality Analytics</text>
+
+  <rect x="652" y="426" width="564" height="232" rx="18" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <text x="680" y="466" fill="#fbbf24" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700">E-COMMERCE &amp; DESKTOP SYSTEMS</text>
+  <text x="680" y="502" fill="#f8fafc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="800">Shopify • Salla • WooCommerce • Electron</text>
+  <text x="680" y="540" fill="#94a3b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15">• Custom Shopify OS 2.0 Liquid &amp; Salla Twig Themes</text>
+  <text x="680" y="570" fill="#94a3b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15">• WooCommerce Smart Category Shipping Plugin (PHP)</text>
+  <text x="680" y="600" fill="#94a3b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15">• Electron 28 + sql.js Offline Arabic Desktop POS/Inventory</text>
+</svg>
