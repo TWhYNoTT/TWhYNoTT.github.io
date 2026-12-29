@@ -1,34 +1,317 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Games</title>
-    <style>
-        .main-container {
-            text-align: center;
-            margin-top: 20px;
-
-        }
-
-        a {
-            border: 1px solid black;
-            padding: 10px;
-            text-decoration: none;
-            color: white;
-            font-weight: bold;
-            background-color: #ff5722;
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abdelrahman Mostafa — Senior Full-Stack, Mobile, VoIP & AI Engineer</title>
+  <meta name="description" content="Senior Full-Stack, Mobile & AI Systems Engineer (6+ years | 100% 5.0★ Upwork). .NET 9, Laravel 10/12, React 19, React Native, Telnyx/Twilio VoIP, OpenAI/Claude, Puppeteer/Playwright & Docker." />
+  <link rel="canonical" href="https://abdoabudeif.me/" />
+  <meta property="og:title" content="Abdelrahman Mostafa — Senior Full-Stack, Mobile, VoIP & AI Engineer" />
+  <meta property="og:description" content="Architecting production SaaS, real-time VoIP/AI platforms, stealth scraping engines, and cross-platform web & mobile apps." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://abdoabudeif.me/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #070b14;
+      --surface: #0f172a;
+      --surface-2: #162033;
+      --border: rgba(148, 163, 184, 0.16);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-2: #818cf8;
+      --green: #34d399;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: radial-gradient(circle at 20% 0%, rgba(56, 189, 248, 0.12), transparent 40%),
+                  radial-gradient(circle at 85% 15%, rgba(129, 140, 248, 0.12), transparent 40%),
+                  var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+    nav {
+      position: sticky; top: 0; z-index: 50;
+      backdrop-filter: blur(14px);
+      background: rgba(7, 11, 20, 0.8);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+    .brand { font-weight: 800; font-size: 1.05rem; letter-spacing: -0.02em; }
+    .brand span { color: var(--accent); }
+    .nav-links { display: flex; gap: 24px; align-items: center; font-size: 0.92rem; color: var(--muted); }
+    .nav-links a:hover { color: var(--text); }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 11px 20px; border-radius: 10px; font-weight: 600; font-size: 0.94rem;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #06101f;
+      box-shadow: 0 8px 24px rgba(56, 189, 248, 0.25);
+    }
+    .btn-primary:hover { transform: translateY(-1px); box-shadow: 0 12px 28px rgba(56, 189, 248, 0.35); }
+    .btn-secondary {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+    .btn-secondary:hover { background: var(--surface-2); }
+    header.hero { padding: 84px 0 64px; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(52, 211, 153, 0.1); border: 1px solid rgba(52, 211, 153, 0.3);
+      color: var(--green); font-size: 0.84rem; font-weight: 600; margin-bottom: 22px;
+    }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); }
+    h1 {
+      font-size: clamp(2.1rem, 4.6vw, 3.45rem);
+      font-weight: 800; line-height: 1.12; letter-spacing: -0.03em;
+      max-width: 840px; margin-bottom: 20px;
+    }
+    .gradient-text {
+      background: linear-gradient(135deg, #f8fafc 10%, var(--accent) 55%, var(--accent-2) 100%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .hero-sub { color: var(--muted); font-size: 1.1rem; max-width: 720px; margin-bottom: 32px; }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 48px; }
+    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; }
+    .stat-card {
+      background: rgba(15, 23, 42, 0.72); border: 1px solid var(--border);
+      border-radius: 14px; padding: 18px 20px;
+    }
+    .stat-val { font-size: 1.55rem; font-weight: 800; color: var(--text); }
+    .stat-label { font-size: 0.85rem; color: var(--muted); margin-top: 2px; }
+    section { padding: 68px 0; border-top: 1px solid var(--border); }
+    .section-title { font-size: 1.8rem; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 10px; }
+    .section-sub { color: var(--muted); margin-bottom: 34px; max-width: 680px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); gap: 22px; }
+    .card {
+      background: rgba(15, 23, 42, 0.78); border: 1px solid var(--border);
+      border-radius: 16px; overflow: hidden;
+      display: flex; flex-direction: column;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+    .card:hover { border-color: rgba(56, 189, 248, 0.45); transform: translateY(-3px); }
+    .card-thumb {
+      width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block;
+      border-bottom: 1px solid var(--border); background: #0b1120;
+    }
+    .card-body {
+      padding: 22px; display: flex; flex-direction: column; flex: 1; justify-content: space-between;
+    }
+    .card-kicker {
+      font-size: 0.75rem; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.08em; color: var(--accent); margin-bottom: 8px;
+    }
+    .card h3 { font-size: 1.12rem; font-weight: 700; margin-bottom: 10px; line-height: 1.35; }
+    .card p { font-size: 0.91rem; color: var(--muted); margin-bottom: 18px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tag {
+      font-size: 0.76rem; font-weight: 600; color: #cbd5e1;
+      background: rgba(148, 163, 184, 0.1); border: 1px solid var(--border);
+      padding: 4px 10px; border-radius: 999px;
+    }
+    .stack-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+    .stack-box {
+      background: rgba(15, 23, 42, 0.65); border: 1px solid var(--border);
+      border-radius: 14px; padding: 20px;
+    }
+    .stack-box h4 { font-size: 0.95rem; font-weight: 700; margin-bottom: 12px; color: var(--accent); }
+    .cta-box {
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.12), rgba(129, 140, 248, 0.14));
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      border-radius: 20px; padding: 44px 32px; text-align: center;
+    }
+    .cta-box h2 { font-size: 1.85rem; font-weight: 800; margin-bottom: 10px; }
+    .cta-box p { color: var(--muted); max-width: 580px; margin: 0 auto 24px; }
+    footer {
+      padding: 32px 0; text-align: center; color: var(--muted);
+      font-size: 0.86rem; border-top: 1px solid var(--border);
+    }
+    @media (max-width: 640px) {
+      .nav-links a:not(.btn) { display: none; }
+      header.hero { padding: 56px 0 44px; }
+    }
+  </style>
 </head>
-
 <body>
-    <div class="main-container">
-        <a href="2048/">2048</a>
-        <a href="fruitNinja/">Fruit Ninja</a>
+  <nav>
+    <div class="container nav-inner">
+      <div class="brand">abdoabudeif<span>.me</span></div>
+      <div class="nav-links">
+        <a href="#projects">Production Systems</a>
+        <a href="#stack">Tech Stack</a>
+        <a href="https://github.com/TWhYNoTT" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn btn-primary" href="https://www.upwork.com/freelancers/~01448c570fc7f814d5" target="_blank" rel="noopener">Hire on Upwork</a>
+      </div>
     </div>
-</body>
+  </nav>
 
+  <header class="hero">
+    <div class="container">
+      <div class="badge"><span class="dot"></span> Available for Senior Contracts &amp; Consulting</div>
+      <h1>Senior Full-Stack, Mobile, <span class="gradient-text">VoIP &amp; AI Systems</span> Engineer</h1>
+      <p class="hero-sub">
+        6+ years architecting and shipping end-to-end production platforms across <strong>.NET 9/10</strong>, <strong>Laravel 10/12</strong>, <strong>React 19</strong>, <strong>React Native</strong>, <strong>Telnyx/Twilio VoIP</strong>, <strong>OpenAI/Claude</strong>, and high-scale <strong>Puppeteer/Playwright</strong> automation.
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="https://www.upwork.com/freelancers/~01448c570fc7f814d5" target="_blank" rel="noopener">Hire Me on Upwork (5.0★)</a>
+        <a class="btn btn-secondary" href="https://github.com/TWhYNoTT" target="_blank" rel="noopener">Explore GitHub</a>
+      </div>
+      <div class="stats">
+        <div class="stat-card">
+          <div class="stat-val">6+ Years</div>
+          <div class="stat-label">Production Full-Stack &amp; Mobile</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-val">5.0 ★ (12/12)</div>
+          <div class="stat-label">Perfect Upwork Client Rating</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-val">Full-Cycle</div>
+          <div class="stat-label">Architecture → Docker/Cloud</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-val">Global Remote</div>
+          <div class="stat-label">US, EU &amp; MENA Clients</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section id="projects">
+    <div class="container">
+      <h2 class="section-title">Featured Production Systems</h2>
+      <p class="section-sub">Real-world platforms architected and shipped across SaaS telephony, live auto auctions, construction tech, fintech AI, and industrial ERPs.</p>
+      <div class="grid">
+        <article class="card">
+          <img class="card-thumb" src="assets/portfolio/1-voip-ai-crm-saas.jpg" alt="Multi-Tenant VoIP & AI CRM SaaS + Softphones" loading="lazy" />
+          <div class="card-body">
+            <div>
+              <div class="card-kicker">VoIP • AI Voice • Cross-Platform</div>
+              <h3>Multi-Tenant VoIP &amp; AI CRM SaaS + Mobile &amp; Desktop Softphones</h3>
+              <p>Cloud telephony &amp; CRM platform featuring Telnyx Call Control, OpenAI voice agents, dual-channel recording/transcription, Stripe credit metering, and FCM wakeups—paired with React Native (WebRTC/Baresip) and C++/Qt6 SIP/RTP softphones.</p>
+            </div>
+            <div class="tags">
+              <span class="tag">.NET 9</span><span class="tag">Blazor</span><span class="tag">React Native</span><span class="tag">Qt6 / C++</span><span class="tag">Telnyx</span><span class="tag">OpenAI</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="card-thumb" src="assets/portfolio/2-auto-auction-live-bidding.jpg" alt="Real-Time Auto Auction & Live Bidding Engine" loading="lazy" />
+          <div class="card-body">
+            <div>
+              <div class="card-kicker">Real-Time • Scraping • Cloud Media</div>
+              <h3>Auto Auction Platform &amp; Real-Time Bidding Engine</h3>
+              <p>Laravel 10 + MySQL/Redis auction portal with Stripe 3DS deposit holds, paired with a Node.js/Socket.IO + Puppeteer Stealth live bidding engine (9-gate safety pipeline &amp; SQLite WAL replay), .NET 9 Cloudflare R2 media sync, and FastAPI vehicle intelligence.</p>
+            </div>
+            <div class="tags">
+              <span class="tag">Laravel 10</span><span class="tag">Node.js</span><span class="tag">Puppeteer</span><span class="tag">Cloudflare R2</span><span class="tag">FastAPI</span><span class="tag">Stripe</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="card-thumb" src="assets/portfolio/3-construction-portal-360-tours.jpg" alt="Construction Portal & 360° WebGL Virtual Tours" loading="lazy" />
+          <div class="card-body">
+            <div>
+              <div class="card-kicker">Construction Tech • 360° WebGL</div>
+              <h3>Operations Hub, Encrypted Loan Portal &amp; 360° Virtual Tours</h3>
+              <p>Laravel 10 operations platform + React 19 SPA with 72+ municipal SEO pages, Meta Pixel + server-side CAPI deduplication, AES-256 encrypted loan intake with PIN-locked broker portals, WhatsApp gateway, and Three.js 360° cubemap walkthroughs.</p>
+            </div>
+            <div class="tags">
+              <span class="tag">Laravel 10</span><span class="tag">React 19</span><span class="tag">TypeScript</span><span class="tag">Three.js</span><span class="tag">Meta CAPI</span><span class="tag">Docker</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="card-thumb" src="assets/portfolio/4-ai-financial-trading.jpg" alt="AI Financial Intelligence & Auto-Trading Platform" loading="lazy" />
+          <div class="card-body">
+            <div>
+              <div class="card-kicker">Fintech • AI • Algorithmic Trading</div>
+              <h3>AI Financial News Intelligence &amp; Auto-Trading Platform</h3>
+              <p>.NET Clean Architecture + Python pipeline scraping financial feeds and analyst picks via rotating proxies, scoring breaking news with OpenAI &amp; Claude, executing trades via Alpaca API with risk checks, and streaming live alerts via SignalR.</p>
+            </div>
+            <div class="tags">
+              <span class="tag">.NET 9</span><span class="tag">OpenAI</span><span class="tag">Claude</span><span class="tag">Alpaca</span><span class="tag">Hangfire</span><span class="tag">SignalR</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="card-thumb" src="assets/portfolio/5-industrial-facility-erp.jpg" alt="13-Stage Industrial Facility ERP & Contractor Portal" loading="lazy" />
+          <div class="card-body">
+            <div>
+              <div class="card-kicker">Enterprise ERP • Workflow</div>
+              <h3>13-Stage Industrial Facility ERP &amp; Contractor Portal</h3>
+              <p>End-to-end rug restoration facility ERP built on Laravel 12, Inertia v2, React 19, and Tailwind v4—featuring QR/barcode tracking, live stain/repair stage timers, photo inspections, custom estimates, Stripe billing, and real-time Socket.IO updates.</p>
+            </div>
+            <div class="tags">
+              <span class="tag">Laravel 12</span><span class="tag">Inertia v2</span><span class="tag">React 19</span><span class="tag">Socket.IO</span><span class="tag">Stripe</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="stack">
+    <div class="container">
+      <h2 class="section-title">Core Technical Stack</h2>
+      <p class="section-sub">Deep end-to-end ownership across backend architecture, modern frontends, mobile apps, and containerized cloud deployments.</p>
+      <div class="stack-grid">
+        <div class="stack-box">
+          <h4>Backend &amp; APIs</h4>
+          <div class="tags">
+            <span class="tag">C# / ASP.NET Core</span><span class="tag">Laravel 9–12</span><span class="tag">Node.js / Express</span><span class="tag">Python / FastAPI</span><span class="tag">SignalR / Socket.IO</span><span class="tag">REST / Webhooks</span>
+          </div>
+        </div>
+        <div class="stack-box">
+          <h4>Frontend &amp; Mobile</h4>
+          <div class="tags">
+            <span class="tag">React 19</span><span class="tag">TypeScript</span><span class="tag">Next.js / Vite</span><span class="tag">React Native (Expo)</span><span class="tag">Flutter</span><span class="tag">Blazor</span><span class="tag">Three.js</span>
+          </div>
+        </div>
+        <div class="stack-box">
+          <h4>Data &amp; DevOps</h4>
+          <div class="tags">
+            <span class="tag">SQL Server</span><span class="tag">MySQL</span><span class="tag">PostgreSQL</span><span class="tag">MongoDB</span><span class="tag">Redis</span><span class="tag">Docker / Traefik</span><span class="tag">Cloudflare R2</span><span class="tag">AWS / Azure</span>
+          </div>
+        </div>
+        <div class="stack-box">
+          <h4>AI, VoIP &amp; Automation</h4>
+          <div class="tags">
+            <span class="tag">OpenAI / Claude</span><span class="tag">Telnyx / Twilio</span><span class="tag">WebRTC / SIP</span><span class="tag">Puppeteer / Playwright</span><span class="tag">Stripe</span><span class="tag">Meta CAPI</span><span class="tag">WhatsApp</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="cta-box">
+        <h2>Have a Complex System to Build?</h2>
+        <p>Whether it's a multi-tenant SaaS, VoIP/AI platform, stealth scraping pipeline, or full-stack web/mobile product—let's map out a clean path to production.</p>
+        <a class="btn btn-primary" href="https://www.upwork.com/freelancers/~01448c570fc7f814d5" target="_blank" rel="noopener">Start a Conversation on Upwork</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">© 2026 Abdelrahman Mostafa — Senior Full-Stack, Mobile, VoIP &amp; AI Systems Engineer</div>
+  </footer>
+</body>
 </html>
