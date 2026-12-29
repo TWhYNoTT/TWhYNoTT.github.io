@@ -4,10 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Abdelrahman Mostafa — Senior Full-Stack, Mobile, VoIP & AI Engineer</title>
-  <meta name="description" content="Senior Full-Stack, Mobile & AI Systems Engineer (6+ years | 100% 5.0★ Upwork). .NET 9, Laravel 10/12, React 19, React Native, Telnyx/Twilio VoIP, OpenAI/Claude, Puppeteer/Playwright & Docker." />
+  <meta name="description" content="Senior Full-Stack, Mobile & AI Systems Engineer (6+ years | 100% 5.0★ Upwork). .NET 9/10, Laravel 10/12, React 19, React Native, Flutter, Telnyx/Twilio VoIP, OpenAI/Claude, Puppeteer/Playwright & Docker." />
   <link rel="canonical" href="https://abdoabudeif.me/" />
   <meta property="og:title" content="Abdelrahman Mostafa — Senior Full-Stack, Mobile, VoIP & AI Engineer" />
-  <meta property="og:description" content="Architecting production SaaS, real-time VoIP/AI platforms, stealth scraping engines, and cross-platform web & mobile apps." />
+  <meta property="og:description" content="Architecting production SaaS, real-time VoIP/AI platforms, stealth scraping engines, 360° WebGL tours, and cross-platform web & mobile apps." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://abdoabudeif.me/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -23,7 +23,8 @@
       --muted: #94a3b8;
       --accent: #38bdf8;
       --accent-2: #818cf8;
-      --green: #34d399;
+      --green: #22c55e;
+      --wa: #25d366;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
@@ -36,22 +37,23 @@
       line-height: 1.65;
     }
     a { color: inherit; text-decoration: none; }
-    .container { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+    .container { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
     nav {
       position: sticky; top: 0; z-index: 50;
       backdrop-filter: blur(14px);
-      background: rgba(7, 11, 20, 0.8);
+      background: rgba(7, 11, 20, 0.82);
       border-bottom: 1px solid var(--border);
     }
-    .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 68px; gap: 16px; }
     .brand { font-weight: 800; font-size: 1.05rem; letter-spacing: -0.02em; }
     .brand span { color: var(--accent); }
-    .nav-links { display: flex; gap: 24px; align-items: center; font-size: 0.92rem; color: var(--muted); }
+    .nav-links { display: flex; gap: 20px; align-items: center; font-size: 0.9rem; color: var(--muted); }
     .nav-links a:hover { color: var(--text); }
     .btn {
       display: inline-flex; align-items: center; gap: 8px;
-      padding: 11px 20px; border-radius: 10px; font-weight: 600; font-size: 0.94rem;
+      padding: 11px 20px; border-radius: 10px; font-weight: 600; font-size: 0.92rem;
       transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+      cursor: pointer; border: none;
     }
     .btn-primary {
       background: linear-gradient(135deg, var(--accent), var(--accent-2));
@@ -59,42 +61,49 @@
       box-shadow: 0 8px 24px rgba(56, 189, 248, 0.25);
     }
     .btn-primary:hover { transform: translateY(-1px); box-shadow: 0 12px 28px rgba(56, 189, 248, 0.35); }
+    .btn-wa {
+      background: rgba(37, 211, 102, 0.14);
+      border: 1px solid rgba(37, 211, 102, 0.4);
+      color: #86efac;
+    }
+    .btn-wa:hover { background: rgba(37, 211, 102, 0.24); transform: translateY(-1px); }
     .btn-secondary {
       background: var(--surface);
       border: 1px solid var(--border);
       color: var(--text);
     }
     .btn-secondary:hover { background: var(--surface-2); }
-    header.hero { padding: 84px 0 64px; }
+    header.hero { padding: 80px 0 60px; }
     .badge {
       display: inline-flex; align-items: center; gap: 8px;
       padding: 6px 14px; border-radius: 999px;
-      background: rgba(52, 211, 153, 0.1); border: 1px solid rgba(52, 211, 153, 0.3);
-      color: var(--green); font-size: 0.84rem; font-weight: 600; margin-bottom: 22px;
+      background: rgba(34, 197, 94, 0.1); border: 1px solid rgba(34, 197, 94, 0.32);
+      color: #86efac; font-size: 0.84rem; font-weight: 600; margin-bottom: 22px;
     }
     .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); }
     h1 {
       font-size: clamp(2.1rem, 4.6vw, 3.45rem);
       font-weight: 800; line-height: 1.12; letter-spacing: -0.03em;
-      max-width: 840px; margin-bottom: 20px;
+      max-width: 860px; margin-bottom: 20px;
     }
     .gradient-text {
       background: linear-gradient(135deg, #f8fafc 10%, var(--accent) 55%, var(--accent-2) 100%);
       -webkit-background-clip: text; -webkit-text-fill-color: transparent;
     }
-    .hero-sub { color: var(--muted); font-size: 1.1rem; max-width: 720px; margin-bottom: 32px; }
-    .hero-cta { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 48px; }
+    .hero-sub { color: var(--muted); font-size: 1.08rem; max-width: 740px; margin-bottom: 30px; }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 46px; }
     .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; }
     .stat-card {
       background: rgba(15, 23, 42, 0.72); border: 1px solid var(--border);
       border-radius: 14px; padding: 18px 20px;
     }
-    .stat-val { font-size: 1.55rem; font-weight: 800; color: var(--text); }
-    .stat-label { font-size: 0.85rem; color: var(--muted); margin-top: 2px; }
-    section { padding: 68px 0; border-top: 1px solid var(--border); }
+    .stat-val { font-size: 1.5rem; font-weight: 800; color: var(--text); }
+    .stat-label { font-size: 0.84rem; color: var(--muted); margin-top: 2px; }
+    section { padding: 66px 0; border-top: 1px solid var(--border); }
     .section-title { font-size: 1.8rem; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 10px; }
-    .section-sub { color: var(--muted); margin-bottom: 34px; max-width: 680px; }
+    .section-sub { color: var(--muted); margin-bottom: 30px; max-width: 700px; }
     .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); gap: 22px; }
+    .grid-compact { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; }
     .card {
       background: rgba(15, 23, 42, 0.78); border: 1px solid var(--border);
       border-radius: 16px; overflow: hidden;
@@ -110,17 +119,29 @@
       padding: 22px; display: flex; flex-direction: column; flex: 1; justify-content: space-between;
     }
     .card-kicker {
-      font-size: 0.75rem; font-weight: 700; text-transform: uppercase;
+      font-size: 0.74rem; font-weight: 700; text-transform: uppercase;
       letter-spacing: 0.08em; color: var(--accent); margin-bottom: 8px;
     }
-    .card h3 { font-size: 1.12rem; font-weight: 700; margin-bottom: 10px; line-height: 1.35; }
-    .card p { font-size: 0.91rem; color: var(--muted); margin-bottom: 18px; }
-    .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .card h3 { font-size: 1.08rem; font-weight: 700; margin-bottom: 8px; line-height: 1.35; }
+    .card p { font-size: 0.89rem; color: var(--muted); margin-bottom: 16px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 7px; }
     .tag {
-      font-size: 0.76rem; font-weight: 600; color: #cbd5e1;
+      font-size: 0.74rem; font-weight: 600; color: #cbd5e1;
       background: rgba(148, 163, 184, 0.1); border: 1px solid var(--border);
       padding: 4px 10px; border-radius: 999px;
     }
+    .filter-bar { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 26px; }
+    .filter-btn {
+      padding: 8px 16px; border-radius: 999px; font-size: 0.84rem; font-weight: 600;
+      background: var(--surface); border: 1px solid var(--border); color: var(--muted);
+      cursor: pointer; transition: all 0.15s ease;
+    }
+    .filter-btn:hover { color: var(--text); border-color: rgba(56, 189, 248, 0.4); }
+    .filter-btn.active {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #06101f; border-color: transparent;
+    }
+    .hidden { display: none !important; }
     .stack-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
     .stack-box {
       background: rgba(15, 23, 42, 0.65); border: 1px solid var(--border);
@@ -133,12 +154,23 @@
       border-radius: 20px; padding: 44px 32px; text-align: center;
     }
     .cta-box h2 { font-size: 1.85rem; font-weight: 800; margin-bottom: 10px; }
-    .cta-box p { color: var(--muted); max-width: 580px; margin: 0 auto 24px; }
+    .cta-box p { color: var(--muted); max-width: 600px; margin: 0 auto 26px; }
+    .cta-actions { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
+    .wa-float {
+      position: fixed; right: 22px; bottom: 22px; z-index: 60;
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 12px 18px; border-radius: 999px;
+      background: #16a34a; color: #ffffff; font-weight: 700; font-size: 0.88rem;
+      box-shadow: 0 10px 28px rgba(22, 163, 74, 0.42);
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+    .wa-float:hover { transform: translateY(-2px); background: #15803d; }
     footer {
-      padding: 32px 0; text-align: center; color: var(--muted);
+      padding: 36px 0 80px; text-align: center; color: var(--muted);
       font-size: 0.86rem; border-top: 1px solid var(--border);
     }
-    @media (max-width: 640px) {
+    footer a { color: var(--accent); }
+    @media (max-width: 720px) {
       .nav-links a:not(.btn) { display: none; }
       header.hero { padding: 56px 0 44px; }
     }
@@ -149,9 +181,11 @@
     <div class="container nav-inner">
       <div class="brand">abdoabudeif<span>.me</span></div>
       <div class="nav-links">
-        <a href="#projects">Production Systems</a>
+        <a href="#featured">Featured</a>
+        <a href="#all-projects">All Projects (20+)</a>
         <a href="#stack">Tech Stack</a>
         <a href="https://github.com/TWhYNoTT" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn btn-wa" href="https://wa.me/201128582404" target="_blank" rel="noopener">WhatsApp</a>
         <a class="btn btn-primary" href="https://www.upwork.com/freelancers/~01448c570fc7f814d5" target="_blank" rel="noopener">Hire on Upwork</a>
       </div>
     </div>
@@ -162,10 +196,11 @@
       <div class="badge"><span class="dot"></span> Available for Senior Contracts &amp; Consulting</div>
       <h1>Senior Full-Stack, Mobile, <span class="gradient-text">VoIP &amp; AI Systems</span> Engineer</h1>
       <p class="hero-sub">
-        6+ years architecting and shipping end-to-end production platforms across <strong>.NET 9/10</strong>, <strong>Laravel 10/12</strong>, <strong>React 19</strong>, <strong>React Native</strong>, <strong>Telnyx/Twilio VoIP</strong>, <strong>OpenAI/Claude</strong>, and high-scale <strong>Puppeteer/Playwright</strong> automation.
+        6+ years architecting and shipping 25+ production systems across <strong>.NET 9/10</strong>, <strong>Laravel 10/12</strong>, <strong>React 19</strong>, <strong>React Native</strong>, <strong>Flutter</strong>, <strong>Telnyx/Twilio VoIP</strong>, <strong>OpenAI/Claude</strong>, and high-scale <strong>Puppeteer/Playwright</strong> automation.
       </p>
       <div class="hero-cta">
         <a class="btn btn-primary" href="https://www.upwork.com/freelancers/~01448c570fc7f814d5" target="_blank" rel="noopener">Hire Me on Upwork (5.0★)</a>
+        <a class="btn btn-wa" href="https://wa.me/201128582404" target="_blank" rel="noopener">WhatsApp: +20 112 858 2404</a>
         <a class="btn btn-secondary" href="https://github.com/TWhYNoTT" target="_blank" rel="noopener">Explore GitHub</a>
       </div>
       <div class="stats">
@@ -178,21 +213,21 @@
           <div class="stat-label">Perfect Upwork Client Rating</div>
         </div>
         <div class="stat-card">
-          <div class="stat-val">Full-Cycle</div>
-          <div class="stat-label">Architecture → Docker/Cloud</div>
+          <div class="stat-val">25+ Systems</div>
+          <div class="stat-label">Shipped Across US, EU &amp; MENA</div>
         </div>
         <div class="stat-card">
-          <div class="stat-val">Global Remote</div>
-          <div class="stat-label">US, EU &amp; MENA Clients</div>
+          <div class="stat-val">End-to-End</div>
+          <div class="stat-label">Architecture → Docker/Cloud</div>
         </div>
       </div>
     </div>
   </header>
 
-  <section id="projects">
+  <section id="featured">
     <div class="container">
-      <h2 class="section-title">Featured Production Systems</h2>
-      <p class="section-sub">Real-world platforms architected and shipped across SaaS telephony, live auto auctions, construction tech, fintech AI, and industrial ERPs.</p>
+      <h2 class="section-title">Flagship Production Ecosystems</h2>
+      <p class="section-sub">Multi-repository platforms architected and maintained in production across cloud telephony, live auto auctions, construction tech, fintech AI, and industrial ERPs.</p>
       <div class="grid">
         <article class="card">
           <img class="card-thumb" src="assets/portfolio/1-voip-ai-crm-saas.jpg" alt="Multi-Tenant VoIP & AI CRM SaaS + Softphones" loading="lazy" />
@@ -200,7 +235,7 @@
             <div>
               <div class="card-kicker">VoIP • AI Voice • Cross-Platform</div>
               <h3>Multi-Tenant VoIP &amp; AI CRM SaaS + Mobile &amp; Desktop Softphones</h3>
-              <p>Cloud telephony &amp; CRM platform featuring Telnyx Call Control, OpenAI voice agents, dual-channel recording/transcription, Stripe credit metering, and FCM wakeups—paired with React Native (WebRTC/Baresip) and C++/Qt6 SIP/RTP softphones.</p>
+              <p>Cloud telephony &amp; CRM suite (.NET 9 + Blazor + SQL Server) with Telnyx Call Control, OpenAI voice agents, dual-channel recording/transcription, Stripe credit metering, and FCM wakeups—paired with React Native (WebRTC/Baresip JNI) and C++/Qt6 custom SIP/RTP softphones.</p>
             </div>
             <div class="tags">
               <span class="tag">.NET 9</span><span class="tag">Blazor</span><span class="tag">React Native</span><span class="tag">Qt6 / C++</span><span class="tag">Telnyx</span><span class="tag">OpenAI</span>
@@ -214,7 +249,7 @@
             <div>
               <div class="card-kicker">Real-Time • Scraping • Cloud Media</div>
               <h3>Auto Auction Platform &amp; Real-Time Bidding Engine</h3>
-              <p>Laravel 10 + MySQL/Redis auction portal with Stripe 3DS deposit holds, paired with a Node.js/Socket.IO + Puppeteer Stealth live bidding engine (9-gate safety pipeline &amp; SQLite WAL replay), .NET 9 Cloudflare R2 media sync, and FastAPI vehicle intelligence.</p>
+              <p>Laravel 10 + MySQL/Redis auction portal with Stripe 3DS deposit holds, GPT-4o Vision Title AI, and NMVTIS/Hiscox compliance—paired with a Node.js/Socket.IO + Puppeteer Stealth 9-gate live bidding engine, .NET 9 Cloudflare R2 sync, and FastAPI IAAI intelligence.</p>
             </div>
             <div class="tags">
               <span class="tag">Laravel 10</span><span class="tag">Node.js</span><span class="tag">Puppeteer</span><span class="tag">Cloudflare R2</span><span class="tag">FastAPI</span><span class="tag">Stripe</span>
@@ -228,7 +263,7 @@
             <div>
               <div class="card-kicker">Construction Tech • 360° WebGL</div>
               <h3>Operations Hub, Encrypted Loan Portal &amp; 360° Virtual Tours</h3>
-              <p>Laravel 10 operations platform + React 19 SPA with 72+ municipal SEO pages, Meta Pixel + server-side CAPI deduplication, AES-256 encrypted loan intake with PIN-locked broker portals, WhatsApp gateway, and Three.js 360° cubemap walkthroughs.</p>
+              <p>Laravel 10 operations platform + React 19 SPA with 72+ California city ADU regulation pages, Meta Pixel + server-side CAPI deduplication, AES-256 encrypted loan intake with PIN-locked broker portals, WhatsApp gateway, and Three.js 360° cubemap walkthroughs.</p>
             </div>
             <div class="tags">
               <span class="tag">Laravel 10</span><span class="tag">React 19</span><span class="tag">TypeScript</span><span class="tag">Three.js</span><span class="tag">Meta CAPI</span><span class="tag">Docker</span>
@@ -242,7 +277,7 @@
             <div>
               <div class="card-kicker">Fintech • AI • Algorithmic Trading</div>
               <h3>AI Financial News Intelligence &amp; Auto-Trading Platform</h3>
-              <p>.NET Clean Architecture + Python pipeline scraping financial feeds and analyst picks via rotating proxies, scoring breaking news with OpenAI &amp; Claude, executing trades via Alpaca API with risk checks, and streaming live alerts via SignalR.</p>
+              <p>.NET Clean Architecture + Python pipelines scraping financial feeds, ZeroHedge, and analyst picks via rotating proxies, scoring breaking news with OpenAI &amp; Claude, executing trades via Alpaca API with risk checks, and streaming live alerts via SignalR + Hangfire.</p>
             </div>
             <div class="tags">
               <span class="tag">.NET 9</span><span class="tag">OpenAI</span><span class="tag">Claude</span><span class="tag">Alpaca</span><span class="tag">Hangfire</span><span class="tag">SignalR</span>
@@ -256,7 +291,7 @@
             <div>
               <div class="card-kicker">Enterprise ERP • Workflow</div>
               <h3>13-Stage Industrial Facility ERP &amp; Contractor Portal</h3>
-              <p>End-to-end rug restoration facility ERP built on Laravel 12, Inertia v2, React 19, and Tailwind v4—featuring QR/barcode tracking, live stain/repair stage timers, photo inspections, custom estimates, Stripe billing, and real-time Socket.IO updates.</p>
+              <p>End-to-end rug restoration facility ERP built on Laravel 12, Inertia v2, React 19, and Tailwind v4—featuring QR/barcode tracking, live stain/repair stage timers, photo inspections, custom estimates, Stripe billing, chemical alerts, and real-time Socket.IO updates.</p>
             </div>
             <div class="tags">
               <span class="tag">Laravel 12</span><span class="tag">Inertia v2</span><span class="tag">React 19</span><span class="tag">Socket.IO</span><span class="tag">Stripe</span>
@@ -267,10 +302,204 @@
     </div>
   </section>
 
+  <section id="all-projects">
+    <div class="container">
+      <h2 class="section-title">Complete Project Portfolio (20+ Additional Systems)</h2>
+      <p class="section-sub">Filter by domain to explore the full breadth of client platforms, mobile apps, AI tools, scrapers, 3D visualizers, and enterprise APIs I've built.</p>
+
+      <div class="filter-bar" role="tablist" aria-label="Filter projects">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="voip-ai">VoIP, AI &amp; Messaging</button>
+        <button class="filter-btn" data-filter="web-saas">Web, SaaS &amp; Enterprise</button>
+        <button class="filter-btn" data-filter="mobile-desktop">Mobile &amp; Desktop</button>
+        <button class="filter-btn" data-filter="scraping-data">Scraping, Data &amp; Tools</button>
+        <button class="filter-btn" data-filter="3d-ecom">3D WebGL &amp; E-Commerce</button>
+      </div>
+
+      <div class="grid-compact" id="project-grid">
+        <article class="card" data-cat="voip-ai">
+          <div class="card-body">
+            <div>
+              <div class="card-kicker">AI Video Generation</div>
+              <h3>Language-Flip AI Video Generator API</h3>
+              <p>ASP.NET Core 9 API generating 27+ language vocabulary learning videos using OpenAI GPT-4, Json2Video parallel Azure TTS scenes, and local FFmpeg intro/outro merging. Dockerized with GHCR CI/CD.</p>
+            </div>
+            <div class="tags"><span class="tag">.NET 9</span><span class="tag">OpenAI</span><span class="tag">Json2Video</span><span class="tag">FFmpeg</span><span class="tag">Docker</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="mobile-desktop web-saas">
+          <div class="card-body">
+            <div>
+              <div class="card-kicker">Multi-Portal Marketplace</div>
+              <h3>Devanza Beauty Salon Platform &amp; Mobile App</h3>
+              <p>.NET 10 Clean Architecture API (29 controllers, MediatR, SignalR, Zammad omnichannel support), 3 React 18/TS portals (Owner, Staff, SuperAdmin with FullCalendar/Leaflet), and Expo React Native customer app with AR/EN i18n.</p>
+            </div>
+            <div class="tags"><span class="tag">.NET 10</span><span class="tag">React 18</span><span class="tag">Expo RN</span><span class="tag">SignalR</span><span class="tag">Zammad</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="mobile-desktop">
+          <div class="card-body">
+            <div>
+              <div class="card-kicker">Offline-First Retail POS</div>
+              <h3>StoreSystem Flutter POS &amp; Inventory Suite</h3>
+              <p>Offline-first Flutter mobile POS with Hive local storage, thermal receipt printing, cash/debt books, supplier/customer invoices, and a Dockerized .NET 9 MySQL cloud sync &amp; backup API.</p>
+            </div>
+            <div class="tags"><span class="tag">Flutter</span><span class="tag">Hive</span><span class="tag">.NET 9</span><span class="tag">MySQL</span><span class="tag">Thermal Print</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="voip-ai web-saas">
+          <div class="card-body">
+            <div>
+              <div class="card-kicker">Omnichannel CRM &amp; Jewelry</div>
+              <h3>Lapis WhatsApp CRM &amp; Gold Jewelry Invoicing</h3>
+              <p>.NET 8 Twilio/WhatsApp backend (campaigns, chatbot, agent assignment, templates) paired with a React 18 CRM dashboard and Arabic gold jewelry maintenance receipt apps with digital customer signatures.</p>
+            </div>
+            <div class="tags"><span class="tag">.NET 8</span><span class="tag">Twilio</span><span class="tag">React 18</span><span class="tag">SQL Server</span><span class="tag">WhatsApp</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="voip-ai">
+          <div class="card-body">
+            <div>
+              <div class="card-kicker">Cloud Telephony &amp; SMS</div>
+              <h3>Twilio Call Center, IVR &amp; AI Lead SMS Hub</h3>
+              <p>Multi-number Twilio IVR, voicemail/transcription, threaded SMS inbox, and bulk scheduled SMS campaigns (GoldScan3D) linked to PristineGreen's OpenAI lead-extraction &amp; SMS relay hub and Stuey's Auto Clean.</p>
+            </div>
+            <div class="tags"><span class="tag">Laravel 8/9</span><span class="tag">Twilio</span><span class="tag">OpenAI</span><span class="tag">Pusher</span><span class="tag">Stripe</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="voip-ai scraping-data">
+          <div class="card-body">
+            <div>
+              <div class="card-kicker">WhatsApp Web Automation</div>
+              <h3>Self-Hosted WhatsApp Web API Gateway</h3>
+              <p>Dockerized Node.js/Express 5 + Socket.IO + <code>whatsapp-web.js</code> gateway with auto-refresh QR web UI, direct/group messaging APIs, deduplication, and real-time webhook forwarding to CRM/operations portals.</p>
+            </div>
+            <div class="tags"><span class="tag">Node.js</span><span class="tag">Express 5</span><span class="tag">Socket.IO</span><span class="tag">Puppeteer</span><span class="tag">Docker</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="mobile-desktop scraping-data">
+          <div class="card-body">
+            <div>
+              <div class="card-kicker">Real-Time DB Sync</div>
+              <h3>SQL Server ↔ MySQL Database Sync Engine</h3>
+              <p>.NET 8 Windows Forms trigger-based change-tracking application synchronizing medical ERP tables (customers, invoices, order works, payments, reports) with failed-record retry queues and persistent state recovery.</p>
+            </div>
+            <div class="tags"><span class="tag">C# / .NET 8</span><span class="tag">WinForms</span><span class="tag">SQL Server</span><span class="tag">MySQL</span><span class="tag">Triggers</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="3d-ecom">
+          <div class="card-body">
+            <div>
+              <div class="card-kicker">3D WebGL Visualization</div>
+              <h3>CharcoalStacks 3D Stockpile Visualizer &amp; Editor</h3>
+              <p>Interactive 250×100 yard 3D stockpile sculpting web app built with React 18, Three.js (<code>@react-three/fiber</code>, <code>drei</code>, simplex noise), and Leaflet map overlays backed by a .NET 9 JWT API.</p>
+            </div>
+            <div class="tags"><span class="tag">Three.js</span><span class="tag">React Three Fiber</span><span class="tag">Leaflet</span><span class="tag">.NET 9</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="voip-ai scraping-data">
+          <div class="card-body">
+            <div>
+              <div class="card-kicker">Chrome MV3 &amp; Speech AI</div>
+              <h3>WhisperExt Real-Time Chrome Tab Transcriber</h3>
+              <p>Chrome Manifest V3 side-panel extension streaming live browser tab audio over WebSockets to a Python FastAPI + <code>faster-whisper</code> + PyTorch/FFmpeg transcription backend (plus WebSpeech offline mode).</p>
+            </div>
+            <div class="tags"><span class="tag">Chrome MV3</span><span class="tag">FastAPI</span><span class="tag">Faster-Whisper</span><span class="tag">WebSockets</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="scraping-data web-saas">
+          <div class="card-body">
+            <div>
+              <div class="card-kicker">Local SEO &amp; Geospatial</div>
+              <h3>Google Maps Geo-Grid Heatmap &amp; EXIF Geotagger</h3>
+              <p>Laravel SaaS tool generating Google Maps local ranking geo-grid heatmaps with points/quota billing, plus binary EXIF/IPTC GPS photo geotagging using PHP Exif Library (PEL) and external site crawler APIs.</p>
+            </div>
+            <div class="tags"><span class="tag">Laravel</span><span class="tag">Google Maps</span><span class="tag">EXIF / IPTC</span><span class="tag">Local SEO</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="web-saas">
+          <div class="card-body">
+            <div>
+              <div class="card-kicker">Logistics &amp; Fulfillment</div>
+              <h3>Royal-Track Shipping Management Platform</h3>
+              <p>Full-stack shipping &amp; order management platform with a .NET 8 SQL Server/Identity API and a React 19 + Redux Toolkit frontend featuring OTP order confirmation flows and role-based dashboards.</p>
+            </div>
+            <div class="tags"><span class="tag">.NET 8</span><span class="tag">React 19</span><span class="tag">Redux Toolkit</span><span class="tag">SQL Server</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="web-saas">
+          <div class="card-body">
+            <div>
+              <div class="card-kicker">Consulting &amp; HR Platforms</div>
+              <h3>Darb Consultation Booking &amp; Attendance HR Systems</h3>
+              <p>.NET 9 Clean Architecture consultation booking platform (client + admin portals, appointments, payments, FluentEmail) and a .NET 9 + React 18/Vite employee attendance &amp; reporting system.</p>
+            </div>
+            <div class="tags"><span class="tag">.NET 9</span><span class="tag">Clean Architecture</span><span class="tag">React 18</span><span class="tag">SQLite / SQL</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="web-saas">
+          <div class="card-body">
+            <div>
+              <div class="card-kicker">Healthcare &amp; Certification</div>
+              <h3>Buraydah Pathology Lab &amp; AWS Welding/NDT APIs</h3>
+              <p>.NET 8 SQL Server APIs for Buraydah Central Hospital patient/pathology analysis management and AWS Welding / NDT inspector certification tracking with a static verification portal and C# backup CLI.</p>
+            </div>
+            <div class="tags"><span class="tag">.NET 8</span><span class="tag">EF Core</span><span class="tag">SQL Server</span><span class="tag">JWT / Identity</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="web-saas">
+          <div class="card-body">
+            <div>
+              <div class="card-kicker">Enterprise SaaS Architecture</div>
+              <h3>Multi-Tenant SaaS ERP &amp; Solar/Cleaning CMS</h3>
+              <p>3-tier Multi-Tenant SaaS ERP architecture (Accounting, Inventory, POS, RBAC, Salla/Zid/ZATCA e-invoicing) alongside production Laravel 9 client portals (Isolar, PristineGreen, Stuey's Auto Clean) with Stripe &amp; DomPDF.</p>
+            </div>
+            <div class="tags"><span class="tag">Laravel</span><span class="tag">Vue 3 / Inertia</span><span class="tag">Multi-Tenant</span><span class="tag">ZATCA / Stripe</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="mobile-desktop 3d-ecom">
+          <div class="card-body">
+            <div>
+              <div class="card-kicker">Desktop &amp; E-Commerce</div>
+              <h3>Electron Desktop POS, Shopify OS 2.0 &amp; Salla Themes</h3>
+              <p>Offline Arabic Windows Inventory &amp; Sales desktop app (Electron 28 + <code>sql.js</code>), custom Shopify Online Store 2.0 Liquid skincare theme, and custom Salla Twig/CSS/JS storefront themes (<code>pluspro-theme</code>).</p>
+            </div>
+            <div class="tags"><span class="tag">Electron</span><span class="tag">SQLite</span><span class="tag">Shopify Liquid</span><span class="tag">Salla / Twig</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="scraping-data">
+          <div class="card-body">
+            <div>
+              <div class="card-kicker">Data, PDF &amp; Self-Hosted Infra</div>
+              <h3>US Air Quality Analytics, PDF Automation &amp; DevOps</h3>
+              <p>React + D3/Recharts + Python Pandas/Seaborn EPA air quality &amp; bridge analytics dashboard, PyMuPDF DMV form filler/signer &amp; blueprint logo redactor, plus self-hosted Chatwoot, LibreTranslate, and Docker/Traefik stacks.</p>
+            </div>
+            <div class="tags"><span class="tag">D3 / Recharts</span><span class="tag">Python / PyMuPDF</span><span class="tag">Chatwoot</span><span class="tag">Traefik</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <section id="stack">
     <div class="container">
       <h2 class="section-title">Core Technical Stack</h2>
-      <p class="section-sub">Deep end-to-end ownership across backend architecture, modern frontends, mobile apps, and containerized cloud deployments.</p>
+      <p class="section-sub">Deep end-to-end ownership across backend architecture, modern frontends, mobile/desktop apps, and containerized cloud deployments.</p>
       <div class="stack-grid">
         <div class="stack-box">
           <h4>Backend &amp; APIs</h4>
@@ -279,9 +508,9 @@
           </div>
         </div>
         <div class="stack-box">
-          <h4>Frontend &amp; Mobile</h4>
+          <h4>Frontend, Mobile &amp; Desktop</h4>
           <div class="tags">
-            <span class="tag">React 19</span><span class="tag">TypeScript</span><span class="tag">Next.js / Vite</span><span class="tag">React Native (Expo)</span><span class="tag">Flutter</span><span class="tag">Blazor</span><span class="tag">Three.js</span>
+            <span class="tag">React 19</span><span class="tag">TypeScript</span><span class="tag">Next.js / Vite</span><span class="tag">React Native (Expo)</span><span class="tag">Flutter</span><span class="tag">Blazor</span><span class="tag">Qt6 / C++</span><span class="tag">Electron</span><span class="tag">Three.js</span>
           </div>
         </div>
         <div class="stack-box">
@@ -293,25 +522,58 @@
         <div class="stack-box">
           <h4>AI, VoIP &amp; Automation</h4>
           <div class="tags">
-            <span class="tag">OpenAI / Claude</span><span class="tag">Telnyx / Twilio</span><span class="tag">WebRTC / SIP</span><span class="tag">Puppeteer / Playwright</span><span class="tag">Stripe</span><span class="tag">Meta CAPI</span><span class="tag">WhatsApp</span>
+            <span class="tag">OpenAI / Claude</span><span class="tag">Telnyx / Twilio</span><span class="tag">WebRTC / SIP</span><span class="tag">Puppeteer / Playwright</span><span class="tag">Stripe</span><span class="tag">Meta CAPI</span><span class="tag">WhatsApp</span><span class="tag">Alpaca</span>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section>
+  <section id="contact">
     <div class="container">
       <div class="cta-box">
         <h2>Have a Complex System to Build?</h2>
-        <p>Whether it's a multi-tenant SaaS, VoIP/AI platform, stealth scraping pipeline, or full-stack web/mobile product—let's map out a clean path to production.</p>
-        <a class="btn btn-primary" href="https://www.upwork.com/freelancers/~01448c570fc7f814d5" target="_blank" rel="noopener">Start a Conversation on Upwork</a>
+        <p>Whether it's a multi-tenant SaaS, VoIP/AI platform, stealth scraping pipeline, or full-stack web/mobile product—reach out directly and let's map out a clean path to production.</p>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="https://www.upwork.com/freelancers/~01448c570fc7f814d5" target="_blank" rel="noopener">Hire on Upwork (5.0★)</a>
+          <a class="btn btn-wa" href="https://wa.me/201128582404" target="_blank" rel="noopener">WhatsApp: +20 112 858 2404</a>
+          <a class="btn btn-secondary" href="https://github.com/TWhYNoTT" target="_blank" rel="noopener">GitHub (@TWhYNoTT)</a>
+        </div>
       </div>
     </div>
   </section>
 
   <footer>
-    <div class="container">© 2026 Abdelrahman Mostafa — Senior Full-Stack, Mobile, VoIP &amp; AI Systems Engineer</div>
+    <div class="container">
+      © 2026 Abdelrahman Mostafa — Senior Full-Stack, Mobile, VoIP &amp; AI Systems Engineer ·
+      <a href="https://wa.me/201128582404" target="_blank" rel="noopener">WhatsApp: +20 112 858 2404</a> ·
+      <a href="https://www.upwork.com/freelancers/~01448c570fc7f814d5" target="_blank" rel="noopener">Upwork</a> ·
+      <a href="https://github.com/TWhYNoTT" target="_blank" rel="noopener">GitHub</a>
+    </div>
   </footer>
+
+  <a class="wa-float" href="https://wa.me/201128582404" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    💬 WhatsApp +20 112 858 2404
+  </a>
+
+  <script>
+    const buttons = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('#project-grid .card');
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        buttons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        cards.forEach(card => {
+          const cats = (card.dataset.cat || '').split(' ');
+          if (filter === 'all' || cats.includes(filter)) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+  </script>
 </body>
 </html>
