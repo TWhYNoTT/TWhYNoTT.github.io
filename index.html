@@ -332,6 +332,16 @@
       <h2 class="section-title">Complete Portfolio — All 47 Production Projects</h2>
       <p class="section-sub">Every individual system, mobile/desktop client, scraping engine, AI pipeline, 3D WebGL tool, and enterprise portal I've built—filter by category or search any technology.</p>
 
+      <div class="controls-row" style="margin-bottom:14px;">
+        <div class="filter-bar" aria-label="Architecture Case Studies">
+          <span style="font-size:0.82rem;font-weight:700;color:var(--accent);padding:6px 4px;">📐 Deep Architecture Case Studies:</span>
+          <a class="filter-btn" href="./case-studies/zingdial.html">ZingDial VoIP &amp; AI →</a>
+          <a class="filter-btn" href="./case-studies/revvbid.html">RevvBid Auction Engine →</a>
+          <a class="filter-btn" href="./case-studies/lumina.html">Lumina &amp; 360° WebGL →</a>
+          <a class="filter-btn" href="./case-studies/devanza.html">Devanza .NET 10 SaaS →</a>
+        </div>
+      </div>
+
       <div class="controls-row">
         <div class="filter-bar" role="tablist" aria-label="Filter projects">
           <button class="filter-btn active" data-filter="all">All (47)</button>
@@ -1033,6 +1043,7 @@
         <p id="modal-desc"></p>
         <div class="tags" id="modal-tags"></div>
         <div class="modal-actions">
+          <a class="btn btn-secondary" id="modal-case" href="#" style="display:none;">📐 Read Full Architecture Case Study →</a>
           <a class="btn btn-wa" id="modal-wa" href="#" target="_blank" rel="noopener">💬 Discuss Similar Project on WhatsApp</a>
           <a class="btn btn-primary" id="modal-email" href="#">✉️ Inquire via Email</a>
         </div>
@@ -1124,6 +1135,16 @@
     const mTags = document.getElementById('modal-tags');
     const mWa = document.getElementById('modal-wa');
     const mEmail = document.getElementById('modal-email');
+    const mCase = document.getElementById('modal-case');
+
+    function matchCaseStudy(t) {
+      const s = t.toLowerCase();
+      if (s.includes('zingdial') || s.includes('zoiperlike')) return './case-studies/zingdial.html';
+      if (s.includes('revvbid') || s.includes('iaai')) return './case-studies/revvbid.html';
+      if (s.includes('lumina') || s.includes('peakadu') || s.includes('360°')) return './case-studies/lumina.html';
+      if (s.includes('devanza')) return './case-studies/devanza.html';
+      return '';
+    }
 
     cards.forEach(card => {
       card.addEventListener('click', () => {
@@ -1138,6 +1159,8 @@
         mTitle.textContent = title;
         mDesc.textContent = desc;
         mTags.innerHTML = tagsHtml;
+        const cs = matchCaseStudy(title);
+        if (cs) { mCase.href = cs; mCase.style.display = 'inline-flex'; } else { mCase.style.display = 'none'; }
         const msg = encodeURIComponent(`Hi Abdelrahman, I saw "${title}" on abdoabudeif.me and would love to discuss a similar project.`);
         mWa.href = `https://wa.me/201128582404?text=${msg}`;
         mEmail.href = `mailto:abdoabudeif@gmail.com?subject=${encodeURIComponent('Project Inquiry: ' + title)}&body=${msg}`;
