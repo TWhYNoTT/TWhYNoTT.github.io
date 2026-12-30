@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Case Study: Multi-Portal Service Booking Marketplace — Abdelrahman Mostafa</title>
-  <meta name="description" content="Case study: Multi-role service booking marketplace with .NET backend, role-based React web portals, and cross-platform bilingual mobile app." />
+  <meta name="description" content="Executive case study: Multi-role service booking marketplace connecting customers, staff, business owners, and administrators across web portals and a bilingual mobile app." />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%2338bdf8' font-family='Segoe UI,Arial,sans-serif' font-weight='800' font-size='28'%3EAM%3C/text%3E%3C/svg%3E" />
   <style>
     :root{--bg:#070b14;--surface:#0f172a;--surface2:#162033;--border:rgba(148,163,184,.18);--text:#f1f5f9;--muted:#94a3b8;--accent:#38bdf8;--accent2:#818cf8}
@@ -23,12 +23,12 @@
     .lead{color:var(--muted);font-size:1.05rem;margin-bottom:24px}
     .grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-bottom:32px}
     .kpi{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:18px}
-    .kpi b{display:block;font-size:1.35rem;color:var(--accent)}
+    .kpi b{display:block;font-size:1.25rem;color:var(--accent);margin-bottom:2px}
     .kpi span{font-size:.84rem;color:var(--muted)}
     section{margin-bottom:34px}
     h2{font-size:1.3rem;margin-bottom:12px;color:#f8fafc}
     p,li{color:#cbd5e1;font-size:.96rem}
-    ul{padding-left:20px;display:grid;gap:8px}
+    ul{padding-left:20px;display:grid;gap:10px}
     .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
     .tag{padding:5px 12px;border-radius:8px;background:var(--surface2);border:1px solid var(--border);font-size:.82rem;font-family:Consolas,monospace;color:#bae6fd}
     .cta{background:linear-gradient(135deg,rgba(56,189,248,.12),rgba(129,140,248,.12));border:1px solid rgba(56,189,248,.3);border-radius:18px;padding:28px;text-align:center;margin-top:40px}
@@ -41,30 +41,39 @@
     <div class="hero">
       <div class="kicker">Case Study • Multi-Portal SaaS &amp; Mobile Marketplace</div>
       <h1>Multi-Portal Service Booking Marketplace (.NET + React + Mobile)</h1>
-      <p class="lead">A complete multi-role booking and operations platform connecting customers, service staff, branch owners, and platform administrators across web and mobile.</p>
+      <p class="lead">Connecting consumers, service staff, branch owners, and platform operators inside one scalable, bilingual web and mobile marketplace ecosystem.</p>
       <div class="grid3">
-        <div class="kpi"><b>Unified Backend</b><span>Scalable .NET API &amp; Live Events</span></div>
-        <div class="kpi"><b>3 Web Portals</b><span>Owner · Staff · Platform Admin</span></div>
-        <div class="kpi"><b>Mobile App</b><span>iOS &amp; Android (Bilingual RTL)</span></div>
+        <div class="kpi"><b>4 User Roles</b><span>Customer · Staff · Owner · Admin</span></div>
+        <div class="kpi"><b>3 Web Portals</b><span>Tailored Operational Dashboards</span></div>
+        <div class="kpi"><b>Bilingual Mobile</b><span>Arabic RTL &amp; English Booking App</span></div>
       </div>
     </div>
 
     <section>
-      <h2>1. Overview &amp; Goals</h2>
-      <p>Multi-branch service businesses needed an integrated marketplace where customers could discover nearby locations and book appointments from mobile, while staff, branch owners, and administrators managed schedules, approvals, and support in real time.</p>
+      <h2>1. Business Challenge</h2>
+      <p>Launching a multi-branch service marketplace requires balancing distinct workflows for every stakeholder: consumers want effortless mobile discovery and booking, staff need live appointment schedules, branch owners need revenue and team visibility, and platform operators need centralized governance, onboarding approvals, and customer support oversight.</p>
     </section>
 
     <section>
-      <h2>2. Key Deliverables</h2>
+      <h2>2. Solution &amp; Core Capabilities</h2>
       <ul>
-        <li><strong>Role-Based Web Portals:</strong> Dedicated dashboards for Business Owners, Staff (live scheduling and shift views), and Platform Administrators (location oversight, onboarding, and analytics).</li>
-        <li><strong>Bilingual Customer Mobile App:</strong> Cross-platform iOS and Android booking experience with full Arabic/English localization and integrated customer support.</li>
-        <li><strong>Real-Time Backend Platform:</strong> Clean, modular API layer supporting secure authentication, live booking notifications, and scalable multi-branch growth.</li>
+        <li><strong>Three Role-Specific Web Portals:</strong> Dedicated experiences for Business Owners (services, branches, earnings), Staff (live booking calendars and shift management), and Platform Administrators (geographic oversight, approvals, and platform analytics).</li>
+        <li><strong>Bilingual Customer Mobile App:</strong> Cross-platform iOS and Android app with full Arabic RTL and English support, location-based discovery, instant appointment booking, and integrated helpdesk support.</li>
+        <li><strong>Scalable Multi-Branch Backend:</strong> Modular enterprise backend coordinating real-time booking notifications, secure sign-in, and clean separation between tenant organizations.</li>
       </ul>
     </section>
 
     <section>
-      <h2>3. Technology Stack &amp; Skills</h2>
+      <h2>3. Business Impact &amp; Value</h2>
+      <ul>
+        <li><strong>Streamlined Multi-Branch Onboarding:</strong> Self-service owner and staff portals enabled rapid expansion across new partner locations with minimal manual admin work.</li>
+        <li><strong>Regional Market Readiness:</strong> Native Arabic RTL and English support opened the platform to broader regional audiences from day one.</li>
+        <li><strong>Real-Time Operational Coordination:</strong> Live booking alerts reduced scheduling conflicts, no-shows, and support response times.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Technology Stack &amp; Skills</h2>
       <div class="tags">
         <span class="tag">.NET 10</span><span class="tag">C#</span><span class="tag">ASP.NET Core</span><span class="tag">EF Core</span><span class="tag">SignalR</span><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">React Native (Expo)</span><span class="tag">REST API</span><span class="tag">RTL / i18n</span>
       </div>
@@ -72,7 +81,7 @@
 
     <div class="cta">
       <h2>Building a Multi-Portal SaaS or Marketplace Platform?</h2>
-      <p>Let's ship a clean, maintainable web and mobile product from day one.</p>
+      <p>Let's ship a clean, maintainable web and mobile product built for long-term growth.</p>
       <div class="cta-row">
         <a class="btn btn-wa" href="https://wa.me/201128582404?text=Hi%20Abdelrahman%2C%20I%20read%20your%20Multi-Portal%20SaaS%20case%20study." target="_blank" rel="noopener">💬 Chat on WhatsApp</a>
         <a class="btn btn-primary" href="https://www.upwork.com/freelancers/~01448c570fc7f814d5" target="_blank" rel="noopener">Hire on Upwork (5.0★)</a>
