@@ -212,7 +212,30 @@
  --accent: #0284c7;
  --accent-2: #4f46e5;
  }
- [data-theme="light"] nav { background: rgba(248, 250, 252, 0.88); }
+ [data-theme="light"] nav { background: rgba(248, 250, 252, 0.92); }
+ [data-theme="light"] .card,
+ [data-theme="light"] .stat-card,
+ [data-theme="light"] .stack-box,
+ [data-theme="light"] .service-card {
+ background: #ffffff;
+ box-shadow: 0 4px 18px rgba(15, 23, 42, 0.06);
+ }
+ [data-theme="light"] .tag {
+ color: #334155;
+ background: #f1f5f9;
+ border-color: rgba(15, 23, 42, 0.12);
+ }
+ [data-theme="light"] .badge {
+ color: #15803d;
+ background: rgba(22, 163, 74, 0.1);
+ border-color: rgba(22, 163, 74, 0.3);
+ }
+ [data-theme="light"] .gradient-text {
+ background: linear-gradient(135deg, #0f172a 0%, #0284c7 55%, #4f46e5 100%);
+ -webkit-background-clip: text;
+ -webkit-text-fill-color: transparent;
+ }
+ [data-theme="light"] .filter-btn.active { color: #ffffff; }
  [data-theme="light"] .btn-primary { color: #ffffff; }
  [data-theme="light"] .btn-wa { color: #15803d; background: rgba(34, 197, 94, 0.12); }
  [data-theme="light"] .stack-box p { color: #334155 !important; }
