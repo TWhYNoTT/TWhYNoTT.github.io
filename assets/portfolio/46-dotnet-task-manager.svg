@@ -24,7 +24,7 @@
  <text x="864" y="318" fill="#f8fafc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="26" font-weight="800">Team Ready</text>
  <rect x="96" y="366" width="1088" height="260" rx="16" fill="#0b1120" stroke="#1e293b"/>
  <text x="128" y="408" fill="#818cf8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="700">PRODUCTION ARCHITECTURE &amp; DELIVERABLES</text>
- <circle cx="136" cy="456" r="5" fill="#818cf8"/><text x="156" y="462" fill="#e2e8f0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="500">Structured C# .NET solution (TaskManagementApp.sln)</text>
+ <circle cx="136" cy="456" r="5" fill="#818cf8"/><text x="156" y="462" fill="#e2e8f0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="500">Structured C# / .NET solution with clean domain layers</text>
  <circle cx="136" cy="516" r="5" fill="#38bdf8"/><text x="156" y="522" fill="#e2e8f0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="500">Task lifecycle management, priorities, assignments &amp; statuses</text>
  <circle cx="136" cy="576" r="5" fill="#818cf8"/><text x="156" y="582" fill="#e2e8f0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="500">Clean object-oriented domain architecture &amp; validation</text>
 </svg>
