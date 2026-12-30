@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Case Study: Multi-Portal Service Booking Marketplace (.NET 10) — Abdelrahman Mostafa</title>
-  <meta name="description" content="NDA-safe architecture case study: .NET 10 Clean Architecture API with MediatR CQRS & SignalR, 3 role-based React portals, and Expo React Native mobile app." />
+  <title>Case Study: Multi-Portal Service Booking Marketplace — Abdelrahman Mostafa</title>
+  <meta name="description" content="Case study: Multi-role service booking marketplace with .NET backend, role-based React web portals, and cross-platform bilingual mobile app." />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%2338bdf8' font-family='Segoe UI,Arial,sans-serif' font-weight='800' font-size='28'%3EAM%3C/text%3E%3C/svg%3E" />
   <style>
     :root{--bg:#070b14;--surface:#0f172a;--surface2:#162033;--border:rgba(148,163,184,.18);--text:#f1f5f9;--muted:#94a3b8;--accent:#38bdf8;--accent2:#818cf8}
@@ -21,7 +21,6 @@
     .kicker{font-size:.76rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
     h1{font-size:clamp(1.8rem,3.4vw,2.6rem);line-height:1.15;margin-bottom:14px}
     .lead{color:var(--muted);font-size:1.05rem;margin-bottom:24px}
-    .cover{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:16px;border:1px solid var(--border);margin-bottom:32px}
     .grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-bottom:32px}
     .kpi{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:18px}
     .kpi b{display:block;font-size:1.35rem;color:var(--accent)}
@@ -40,61 +39,40 @@
   <nav><div class="wrap nav-row"><a class="btn" href="../">← All 47 Projects</a><div style="display:flex;gap:10px;"><a class="btn" href="../cv.html">CV</a><a class="btn btn-primary" href="https://wa.me/201128582404?text=Hi%20Abdelrahman%2C%20I%20read%20your%20Multi-Portal%20SaaS%20case%20study." target="_blank" rel="noopener">Discuss .NET / Mobile SaaS</a></div></div></nav>
   <main class="wrap">
     <div class="hero">
-      <div class="kicker">NDA-Safe Architecture Case Study • .NET 10 Multi-Portal Marketplace</div>
-      <h1>Multi-Portal Service Booking Marketplace (.NET 10 + React + Expo RN)</h1>
-      <p class="lead">A multi-role booking and operations ecosystem engineered with .NET 10 Clean Architecture, MediatR CQRS, SignalR real-time updates, 3 role-specific React web portals, and a bilingual RTL mobile app.</p>
-      <div style="background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:22px;margin-bottom:32px;overflow-x:auto">
-        <svg viewBox="0 0 880 185" width="100%" xmlns="http://www.w3.org/2000/svg" style="font-family:Segoe UI,sans-serif">
-          <rect x="10" y="14" width="215" height="66" rx="10" fill="#162033" stroke="#38bdf8" stroke-width="1.5"/>
-          <text x="117" y="40" fill="#f8fafc" font-size="13" font-weight="700" text-anchor="middle">3 Role-Based Web Portals</text>
-          <text x="117" y="61" fill="#94a3b8" font-size="11" text-anchor="middle">Owner • Staff • Platform Admin</text>
-          <rect x="10" y="102" width="215" height="66" rx="10" fill="#162033" stroke="#818cf8" stroke-width="1.5"/>
-          <text x="117" y="128" fill="#f8fafc" font-size="13" font-weight="700" text-anchor="middle">Expo React Native App</text>
-          <text x="117" y="149" fill="#94a3b8" font-size="11" text-anchor="middle">iOS &amp; Android • Arabic RTL / EN</text>
-          <rect x="305" y="44" width="260" height="94" rx="12" fill="#0c192c" stroke="#38bdf8" stroke-width="2"/>
-          <text x="435" y="76" fill="#38bdf8" font-size="14" font-weight="800" text-anchor="middle">.NET 10 Clean Architecture API</text>
-          <text x="435" y="98" fill="#cbd5e1" font-size="11" text-anchor="middle">MediatR CQRS • FluentValidation</text>
-          <text x="435" y="118" fill="#94a3b8" font-size="11" text-anchor="middle">JWT / OAuth 2.0 • SignalR Live Events</text>
-          <rect x="645" y="44" width="220" height="94" rx="10" fill="#162033" stroke="#22c55e" stroke-width="1.5"/>
-          <text x="755" y="76" fill="#f8fafc" font-size="13" font-weight="700" text-anchor="middle">Data &amp; Support Layer</text>
-          <text x="755" y="98" fill="#94a3b8" font-size="11" text-anchor="middle">EF Core • Relational DB</text>
-          <text x="755" y="118" fill="#94a3b8" font-size="11" text-anchor="middle">Geospatial Maps • Ticketing</text>
-          <line x1="225" y1="47" x2="305" y2="80" stroke="#38bdf8" stroke-width="1.6"/>
-          <line x1="225" y1="135" x2="305" y2="104" stroke="#818cf8" stroke-width="1.6"/>
-          <line x1="565" y1="91" x2="645" y2="91" stroke="#22c55e" stroke-width="1.6"/>
-        </svg>
-      </div>
+      <div class="kicker">Case Study • Multi-Portal SaaS &amp; Mobile Marketplace</div>
+      <h1>Multi-Portal Service Booking Marketplace (.NET + React + Mobile)</h1>
+      <p class="lead">A complete multi-role booking and operations platform connecting customers, service staff, branch owners, and platform administrators across web and mobile.</p>
       <div class="grid3">
-        <div class="kpi"><b>Clean Arch</b><span>.NET 10 + EF Core + MediatR</span></div>
+        <div class="kpi"><b>Unified Backend</b><span>Scalable .NET API &amp; Live Events</span></div>
         <div class="kpi"><b>3 Web Portals</b><span>Owner · Staff · Platform Admin</span></div>
-        <div class="kpi"><b>Expo Mobile</b><span>React Native + Bilingual RTL</span></div>
+        <div class="kpi"><b>Mobile App</b><span>iOS &amp; Android (Bilingual RTL)</span></div>
       </div>
     </div>
 
     <section>
-      <h2>1. The Challenge</h2>
-      <p>Multi-branch service marketplaces require strict role-based isolation across Customers, Staff, Branch Owners, and Platform Administrators — with live appointment calendars, geospatial discovery, bilingual Arabic/English RTL interfaces, and integrated customer support.</p>
+      <h2>1. Overview &amp; Goals</h2>
+      <p>Multi-branch service businesses needed an integrated marketplace where customers could discover nearby locations and book appointments from mobile, while staff, branch owners, and administrators managed schedules, approvals, and support in real time.</p>
     </section>
 
     <section>
-      <h2>2. Key Engineering Contributions</h2>
+      <h2>2. Key Deliverables</h2>
       <ul>
-        <li><strong>.NET 10 Clean Architecture API:</strong> Modular REST backend using EF Core, MediatR CQRS handlers, FluentValidation pipelines, Mapster projections, JWT + OAuth 2.0 authentication, and SignalR real-time booking notifications.</li>
-        <li><strong>3 Role-Specific React / TypeScript Portals:</strong> Dedicated portals for Business Owners, Staff (interactive calendar scheduling &amp; shift management), and Platform Admins (map-based branch oversight, onboarding approvals, analytics).</li>
-        <li><strong>Cross-Platform Mobile App:</strong> Expo React Native iOS/Android customer booking app with full Arabic RTL / English i18n and real-time support ticket integration.</li>
+        <li><strong>Role-Based Web Portals:</strong> Dedicated dashboards for Business Owners, Staff (live scheduling and shift views), and Platform Administrators (location oversight, onboarding, and analytics).</li>
+        <li><strong>Bilingual Customer Mobile App:</strong> Cross-platform iOS and Android booking experience with full Arabic/English localization and integrated customer support.</li>
+        <li><strong>Real-Time Backend Platform:</strong> Clean, modular API layer supporting secure authentication, live booking notifications, and scalable multi-branch growth.</li>
       </ul>
     </section>
 
     <section>
-      <h2>3. Technology Stack</h2>
+      <h2>3. Technology Stack &amp; Skills</h2>
       <div class="tags">
-        <span class="tag">.NET 10</span><span class="tag">EF Core</span><span class="tag">MediatR / CQRS</span><span class="tag">FluentValidation</span><span class="tag">SignalR</span><span class="tag">React 18 / TS</span><span class="tag">FullCalendar</span><span class="tag">Leaflet</span><span class="tag">Expo React Native</span>
+        <span class="tag">.NET 10</span><span class="tag">C#</span><span class="tag">ASP.NET Core</span><span class="tag">EF Core</span><span class="tag">SignalR</span><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">React Native (Expo)</span><span class="tag">REST API</span><span class="tag">RTL / i18n</span>
       </div>
     </section>
 
     <div class="cta">
       <h2>Building a Multi-Portal SaaS or Marketplace Platform?</h2>
-      <p>Let's ship a clean, maintainable .NET + React + Mobile architecture from day one.</p>
+      <p>Let's ship a clean, maintainable web and mobile product from day one.</p>
       <div class="cta-row">
         <a class="btn btn-wa" href="https://wa.me/201128582404?text=Hi%20Abdelrahman%2C%20I%20read%20your%20Multi-Portal%20SaaS%20case%20study." target="_blank" rel="noopener">💬 Chat on WhatsApp</a>
         <a class="btn btn-primary" href="https://www.upwork.com/freelancers/~01448c570fc7f814d5" target="_blank" rel="noopener">Hire on Upwork (5.0★)</a>

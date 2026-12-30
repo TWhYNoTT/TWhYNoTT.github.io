@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Case Study: Real-Time Vehicle Auction &amp; Bidding Platform — Abdelrahman Mostafa</title>
-  <meta name="description" content="NDA-safe architecture case study: Multi-service real-time vehicle auction platform built with Laravel, Node.js/Socket.IO, .NET 9 cloud media sync & Python FastAPI." />
+  <meta name="description" content="Case study: Real-time online vehicle auction marketplace with live bidding, automated document workflows, AI inspection, and cloud media delivery." />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%2338bdf8' font-family='Segoe UI,Arial,sans-serif' font-weight='800' font-size='28'%3EAM%3C/text%3E%3C/svg%3E" />
   <style>
     :root{--bg:#070b14;--surface:#0f172a;--surface2:#162033;--border:rgba(148,163,184,.18);--text:#f1f5f9;--muted:#94a3b8;--accent:#38bdf8;--accent2:#818cf8}
@@ -30,7 +30,6 @@
     h2{font-size:1.3rem;margin-bottom:12px;color:#f8fafc}
     p,li{color:#cbd5e1;font-size:.96rem}
     ul{padding-left:20px;display:grid;gap:8px}
-    .arch-box{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:22px;overflow-x:auto}
     .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
     .tag{padding:5px 12px;border-radius:8px;background:var(--surface2);border:1px solid var(--border);font-size:.82rem;font-family:Consolas,monospace;color:#bae6fd}
     .cta{background:linear-gradient(135deg,rgba(56,189,248,.12),rgba(129,140,248,.12));border:1px solid rgba(56,189,248,.3);border-radius:18px;padding:28px;text-align:center;margin-top:40px}
@@ -41,71 +40,41 @@
   <nav><div class="wrap nav-row"><a class="btn" href="../">← All 47 Projects</a><div style="display:flex;gap:10px;"><a class="btn" href="../cv.html">CV</a><a class="btn btn-primary" href="https://wa.me/201128582404?text=Hi%20Abdelrahman%2C%20I%20read%20your%20Real-Time%20Auction%20case%20study." target="_blank" rel="noopener">Discuss Real-Time Platform</a></div></div></nav>
   <main class="wrap">
     <div class="hero">
-      <div class="kicker">NDA-Safe Architecture Case Study • Real-Time Auctions &amp; Microservices</div>
-      <h1>Real-Time Vehicle Auction Platform, Live Bidding Engine &amp; Media Pipeline</h1>
-      <p class="lead">A polyglot multi-service architecture uniting a Laravel web portal, Node.js/Socket.IO real-time bidding engine, .NET 9 cloud object-storage media syncer, and Python FastAPI analytics service.</p>
+      <div class="kicker">Case Study • Real-Time Marketplace &amp; Automation</div>
+      <h1>Real-Time Vehicle Auction Platform &amp; Live Bidding Ecosystem</h1>
+      <p class="lead">A multi-service online marketplace supporting high-traffic inventory search, live bidding workflows, automated buyer paperwork, and scalable cloud media delivery.</p>
       <img class="cover" src="../assets/portfolio/2-auto-auction-live-bidding.jpg" alt="Real-Time Vehicle Auction Platform" />
       <div class="grid3">
-        <div class="kpi"><b>Sub-Second</b><span>WebSocket Live Bidding Sync</span></div>
-        <div class="kpi"><b>WAL Durable</b><span>Deterministic Bid Safety Ledger</span></div>
-        <div class="kpi"><b>4 Services</b><span>Laravel · Node.js · .NET 9 · Python</span></div>
+        <div class="kpi"><b>Real-Time Bidding</b><span>Live Event &amp; Status Updates</span></div>
+        <div class="kpi"><b>Cloud Media</b><span>Scalable High-Volume Assets</span></div>
+        <div class="kpi"><b>Full-Cycle Ops</b><span>Payments, AI &amp; Documents</span></div>
       </div>
     </div>
 
     <section>
-      <h2>1. The Challenge</h2>
-      <p>Online vehicle auction buyers required real-time lane updates, strict pre-bid and deposit verification (Stripe 3DS holds), automated document generation, AI-assisted document inspection, and high-throughput media ingestion without overwhelming primary web servers.</p>
+      <h2>1. Overview &amp; Goals</h2>
+      <p>Online automotive buyers needed a fast, dependable marketplace to browse large vehicle inventories, participate in live bidding with verified deposits, complete post-sale documentation smoothly, and view high-resolution listing media without slowdowns.</p>
     </section>
 
     <section>
-      <h2>2. High-Level Architecture</h2>
-      <div class="arch-box">
-        <svg viewBox="0 0 880 210" width="100%" xmlns="http://www.w3.org/2000/svg" style="font-family:Segoe UI,sans-serif">
-          <rect x="10" y="55" width="210" height="96" rx="12" fill="#0c192c" stroke="#38bdf8" stroke-width="2"/>
-          <text x="115" y="88" fill="#38bdf8" font-size="14" font-weight="800" text-anchor="middle">Laravel Web Portal</text>
-          <text x="115" y="110" fill="#cbd5e1" font-size="11" text-anchor="middle">MySQL 8 • Redis • Stripe 3DS</text>
-          <text x="115" y="130" fill="#94a3b8" font-size="11" text-anchor="middle">Search • Document AI • PDF Workflows</text>
-
-          <rect x="295" y="16" width="255" height="80" rx="10" fill="#162033" stroke="#22c55e" stroke-width="1.5"/>
-          <text x="422" y="45" fill="#f8fafc" font-size="13" font-weight="700" text-anchor="middle">Node.js / Socket.IO Bidding Core</text>
-          <text x="422" y="67" fill="#94a3b8" font-size="11" text-anchor="middle">Multi-Gate Validation • SQLite WAL</text>
-
-          <rect x="295" y="114" width="255" height="80" rx="10" fill="#162033" stroke="#818cf8" stroke-width="1.5"/>
-          <text x="422" y="143" fill="#f8fafc" font-size="13" font-weight="700" text-anchor="middle">Python FastAPI Data Service</text>
-          <text x="422" y="165" fill="#94a3b8" font-size="11" text-anchor="middle">Normalization • Vision AI Scoring</text>
-
-          <rect x="625" y="55" width="240" height="96" rx="10" fill="#162033" stroke="#f59e0b" stroke-width="1.5"/>
-          <text x="745" y="88" fill="#f8fafc" font-size="13" font-weight="700" text-anchor="middle">.NET 9 Media Sync Service</text>
-          <text x="745" y="110" fill="#94a3b8" font-size="11" text-anchor="middle">Signed Manifest Ingestion</text>
-          <text x="745" y="130" fill="#94a3b8" font-size="11" text-anchor="middle">Cloudflare R2 + Retention Cleanup</text>
-
-          <line x1="220" y1="88" x2="295" y2="56" stroke="#22c55e" stroke-width="1.6"/>
-          <line x1="220" y1="118" x2="295" y2="154" stroke="#818cf8" stroke-width="1.6"/>
-          <line x1="550" y1="56" x2="625" y2="90" stroke="#f59e0b" stroke-width="1.6"/>
-          <line x1="550" y1="154" x2="625" y2="118" stroke="#f59e0b" stroke-width="1.6"/>
-        </svg>
-      </div>
-    </section>
-
-    <section>
-      <h2>3. Key Engineering Contributions</h2>
+      <h2>2. Key Deliverables</h2>
       <ul>
-        <li><strong>Deterministic Bid Safety &amp; Replay:</strong> Engineered a multi-gate validation pipeline backed by SQLite WAL to verify buyer deposits, bid increments, and duplicate suppression before dispatching live bids, with guaranteed event replay on reconnect.</li>
-        <li><strong>High-Throughput Cloud Media Sync:</strong> Built a dedicated `.NET 9` service syncing high-volume inventory photography to Cloudflare R2 with signed manifests and scheduled retention cleanup.</li>
-        <li><strong>AI Vision &amp; Automated Document Generation:</strong> Integrated multimodal vision models for document/damage analysis alongside automated PDF generation and signature workflows.</li>
+        <li><strong>Customer Marketplace &amp; Search Portal:</strong> Fast inventory search, buyer dashboards, secure payment and deposit workflows, and automated post-purchase PDF documentation.</li>
+        <li><strong>Live Bidding &amp; Pre-Bid Coordination:</strong> Real-time bid status streaming with safety checks to prevent duplicate or out-of-range actions during busy auction sessions.</li>
+        <li><strong>Automated Media &amp; Data Services:</strong> Dedicated background services keeping vehicle listings, imagery, and AI-assisted condition/document reviews synchronized at scale.</li>
       </ul>
     </section>
 
     <section>
-      <h2>4. Technology Stack</h2>
+      <h2>3. Technology Stack &amp; Skills</h2>
       <div class="tags">
-        <span class="tag">Laravel 10</span><span class="tag">MySQL 8</span><span class="tag">Redis</span><span class="tag">Node.js / Express</span><span class="tag">Socket.IO</span><span class="tag">SQLite WAL</span><span class="tag">.NET 9</span><span class="tag">Cloudflare R2</span><span class="tag">Python FastAPI</span><span class="tag">OpenAI Vision</span><span class="tag">Stripe 3DS</span><span class="tag">Docker / Traefik</span>
+        <span class="tag">Laravel</span><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">Redis</span><span class="tag">Node.js</span><span class="tag">Socket.IO</span><span class="tag">Puppeteer</span><span class="tag">.NET 9</span><span class="tag">Cloudflare R2</span><span class="tag">Python / FastAPI</span><span class="tag">OpenAI Vision</span><span class="tag">Stripe</span><span class="tag">Docker / Traefik</span>
       </div>
     </section>
 
     <div class="cta">
-      <h2>Need a Real-Time Marketplace, Bidding, or Multi-Service Architecture?</h2>
-      <p>Let's design a resilient system built for speed and data integrity.</p>
+      <h2>Need a Real-Time Marketplace, Bidding, or Multi-Service Platform?</h2>
+      <p>Let's design a dependable system built for speed and scale.</p>
       <div class="cta-row">
         <a class="btn btn-wa" href="https://wa.me/201128582404?text=Hi%20Abdelrahman%2C%20I%20read%20your%20Real-Time%20Auction%20case%20study." target="_blank" rel="noopener">💬 Chat on WhatsApp</a>
         <a class="btn btn-primary" href="https://www.upwork.com/freelancers/~01448c570fc7f814d5" target="_blank" rel="noopener">Hire on Upwork (5.0★)</a>
