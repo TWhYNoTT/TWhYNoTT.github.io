@@ -1,62 +1,62 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#080e1a"/><stop offset="100%" stop-color="#121d30"/></linearGradient>
-    <radialGradient id="g1" cx="25%" cy="30%" r="50%"><stop offset="0%" stop-color="#14b8a6" stop-opacity="0.22"/><stop offset="100%" stop-color="#14b8a6" stop-opacity="0"/></radialGradient>
-    <radialGradient id="g2" cx="80%" cy="70%" r="50%"><stop offset="0%" stop-color="#f97316" stop-opacity="0.2"/><stop offset="100%" stop-color="#f97316" stop-opacity="0"/></radialGradient>
-  </defs>
-  <rect width="1280" height="720" fill="url(#bg)"/>
-  <rect width="1280" height="720" fill="url(#g1)"/>
-  <rect width="1280" height="720" fill="url(#g2)"/>
-  <text x="64" y="88" fill="#f8fafc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="38" font-weight="800" letter-spacing="-0.8">3D WebGL Stockpile Sculptor &amp; Geo-Heatmap</text>
-  <g font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="600">
-    <rect x="64" y="108" width="144" height="32" rx="16" fill="#1e293b" stroke="#2dd4bf" stroke-opacity="0.5"/><text x="136" y="129" fill="#99f6e4" text-anchor="middle">Three.js / R3F</text>
-    <rect x="220" y="108" width="150" height="32" rx="16" fill="#1e293b" stroke="#fb923c" stroke-opacity="0.5"/><text x="295" y="129" fill="#fed7aa" text-anchor="middle">Leaflet + Maps</text>
-    <rect x="382" y="108" width="94" height="32" rx="16" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.5"/><text x="429" y="129" fill="#bae6fd" text-anchor="middle">.NET 9</text>
-    <rect x="488" y="108" width="106" height="32" rx="16" fill="#1e293b" stroke="#34d399" stroke-opacity="0.5"/><text x="541" y="129" fill="#a7f3d0" text-anchor="middle">Laravel</text>
-  </g>
-  <!-- Left: 3D WebGL Viewport -->
-  <rect x="64" y="170" width="564" height="492" rx="20" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
-  <text x="92" y="210" fill="#2dd4bf" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="700">CHARCOALSTACKS — 3D YARD &amp; BRUSH SCULPTOR (250×100)</text>
-  <rect x="92" y="230" width="508" height="330" rx="14" fill="#070b14" stroke="#1e293b"/>
-  <!-- Stylized 3D Wireframe Mound -->
-  <polygon points="140,490 280,320 420,340 550,490" fill="#14b8a6" fill-opacity="0.18" stroke="#2dd4bf" stroke-width="2"/>
-  <polygon points="210,490 340,280 490,490" fill="#38bdf8" fill-opacity="0.18" stroke="#38bdf8" stroke-width="2"/>
-  <line x1="120" y1="490" x2="570" y2="490" stroke="#334155" stroke-width="1.5"/>
-  <line x1="150" y1="520" x2="540" y2="520" stroke="#1e293b" stroke-width="1.5"/>
-  <text x="346" y="544" fill="#94a3b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" text-anchor="middle">Interactive BrushEdit: Add • Remove • Smooth • Volume Sync</text>
-  <rect x="92" y="582" width="160" height="54" rx="10" fill="#162033" stroke="#2dd4bf" stroke-opacity="0.4"/><text x="172" y="615" fill="#99f6e4" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">Simplex Noise</text>
-  <rect x="266" y="582" width="160" height="54" rx="10" fill="#162033" stroke="#38bdf8" stroke-opacity="0.4"/><text x="346" y="615" fill="#bae6fd" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">Leaflet Draw</text>
-  <rect x="440" y="582" width="160" height="54" rx="10" fill="#162033" stroke="#fb923c" stroke-opacity="0.4"/><text x="520" y="615" fill="#fed7aa" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">.NET 9 JWT API</text>
-  <!-- Right: Geo-Grid Heatmap -->
-  <rect x="652" y="170" width="564" height="492" rx="20" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
-  <text x="680" y="210" fill="#fb923c" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="700">LOCAL SEO GEO-GRID HEATMAP &amp; EXIF GEOTAGGER</text>
-  <rect x="680" y="230" width="508" height="330" rx="14" fill="#0b1320" stroke="#1e293b"/>
-  <!-- 5x4 Ranking Pin Grid -->
-  <g font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="800" text-anchor="middle">
-    <circle cx="756" cy="290" r="22" fill="#16a34a"/><text x="756" y="295" fill="#fff">1</text>
-    <circle cx="845" cy="290" r="22" fill="#16a34a"/><text x="845" y="295" fill="#fff">2</text>
-    <circle cx="934" cy="290" r="22" fill="#16a34a"/><text x="934" y="295" fill="#fff">1</text>
-    <circle cx="1023" cy="290" r="22" fill="#22c55e"/><text x="1023" y="295" fill="#fff">3</text>
-    <circle cx="1112" cy="290" r="22" fill="#f59e0b"/><text x="1112" y="295" fill="#06101f">6</text>
+ <defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#080e1a"/><stop offset="100%" stop-color="#121d30"/></linearGradient>
+ <radialGradient id="g1" cx="25%" cy="30%" r="50%"><stop offset="0%" stop-color="#14b8a6" stop-opacity="0.22"/><stop offset="100%" stop-color="#14b8a6" stop-opacity="0"/></radialGradient>
+ <radialGradient id="g2" cx="80%" cy="70%" r="50%"><stop offset="0%" stop-color="#f97316" stop-opacity="0.2"/><stop offset="100%" stop-color="#f97316" stop-opacity="0"/></radialGradient>
+ </defs>
+ <rect width="1280" height="720" fill="url(#bg)"/>
+ <rect width="1280" height="720" fill="url(#g1)"/>
+ <rect width="1280" height="720" fill="url(#g2)"/>
+ <text x="64" y="88" fill="#f8fafc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="38" font-weight="800" letter-spacing="-0.8">3D WebGL Stockpile Sculptor &amp; Geo-Heatmap</text>
+ <g font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="600">
+ <rect x="64" y="108" width="144" height="32" rx="16" fill="#1e293b" stroke="#2dd4bf" stroke-opacity="0.5"/><text x="136" y="129" fill="#99f6e4" text-anchor="middle">Three.js / R3F</text>
+ <rect x="220" y="108" width="150" height="32" rx="16" fill="#1e293b" stroke="#fb923c" stroke-opacity="0.5"/><text x="295" y="129" fill="#fed7aa" text-anchor="middle">Leaflet + Maps</text>
+ <rect x="382" y="108" width="94" height="32" rx="16" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.5"/><text x="429" y="129" fill="#bae6fd" text-anchor="middle">.NET 9</text>
+ <rect x="488" y="108" width="106" height="32" rx="16" fill="#1e293b" stroke="#34d399" stroke-opacity="0.5"/><text x="541" y="129" fill="#a7f3d0" text-anchor="middle">Laravel</text>
+ </g>
+ <!-- Left: 3D WebGL Viewport -->
+ <rect x="64" y="170" width="564" height="492" rx="20" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+ <text x="92" y="210" fill="#2dd4bf" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="700">3D Stockpile — 3D YARD &amp; BRUSH SCULPTOR (250×100)</text>
+ <rect x="92" y="230" width="508" height="330" rx="14" fill="#070b14" stroke="#1e293b"/>
+ <!-- Stylized 3D Wireframe Mound -->
+ <polygon points="140,490 280,320 420,340 550,490" fill="#14b8a6" fill-opacity="0.18" stroke="#2dd4bf" stroke-width="2"/>
+ <polygon points="210,490 340,280 490,490" fill="#38bdf8" fill-opacity="0.18" stroke="#38bdf8" stroke-width="2"/>
+ <line x1="120" y1="490" x2="570" y2="490" stroke="#334155" stroke-width="1.5"/>
+ <line x1="150" y1="520" x2="540" y2="520" stroke="#1e293b" stroke-width="1.5"/>
+ <text x="346" y="544" fill="#94a3b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" text-anchor="middle">Interactive BrushEdit: Add • Remove • Smooth • Volume Sync</text>
+ <rect x="92" y="582" width="160" height="54" rx="10" fill="#162033" stroke="#2dd4bf" stroke-opacity="0.4"/><text x="172" y="615" fill="#99f6e4" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">Simplex Noise</text>
+ <rect x="266" y="582" width="160" height="54" rx="10" fill="#162033" stroke="#38bdf8" stroke-opacity="0.4"/><text x="346" y="615" fill="#bae6fd" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">Leaflet Draw</text>
+ <rect x="440" y="582" width="160" height="54" rx="10" fill="#162033" stroke="#fb923c" stroke-opacity="0.4"/><text x="520" y="615" fill="#fed7aa" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">.NET 9 JWT API</text>
+ <!-- Right: Geo-Grid Heatmap -->
+ <rect x="652" y="170" width="564" height="492" rx="20" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+ <text x="680" y="210" fill="#fb923c" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="700">LOCAL SEO GEO-GRID HEATMAP &amp; EXIF GEOTAGGER</text>
+ <rect x="680" y="230" width="508" height="330" rx="14" fill="#0b1320" stroke="#1e293b"/>
+ <!-- 5x4 Ranking Pin Grid -->
+ <g font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="800" text-anchor="middle">
+ <circle cx="756" cy="290" r="22" fill="#16a34a"/><text x="756" y="295" fill="#fff">1</text>
+ <circle cx="845" cy="290" r="22" fill="#16a34a"/><text x="845" y="295" fill="#fff">2</text>
+ <circle cx="934" cy="290" r="22" fill="#16a34a"/><text x="934" y="295" fill="#fff">1</text>
+ <circle cx="1023" cy="290" r="22" fill="#22c55e"/><text x="1023" y="295" fill="#fff">3</text>
+ <circle cx="1112" cy="290" r="22" fill="#f59e0b"/><text x="1112" y="295" fill="#06101f">6</text>
 
-    <circle cx="756" cy="364" r="22" fill="#16a34a"/><text x="756" y="369" fill="#fff">1</text>
-    <circle cx="845" cy="364" r="22" fill="#16a34a"/><text x="845" y="369" fill="#fff">1</text>
-    <circle cx="934" cy="364" r="22" fill="#15803d" stroke="#86efac" stroke-width="3"/><text x="934" y="369" fill="#fff">1</text>
-    <circle cx="1023" cy="364" r="22" fill="#16a34a"/><text x="1023" y="369" fill="#fff">2</text>
-    <circle cx="1112" cy="364" r="22" fill="#22c55e"/><text x="1112" y="369" fill="#fff">4</text>
+ <circle cx="756" cy="364" r="22" fill="#16a34a"/><text x="756" y="369" fill="#fff">1</text>
+ <circle cx="845" cy="364" r="22" fill="#16a34a"/><text x="845" y="369" fill="#fff">1</text>
+ <circle cx="934" cy="364" r="22" fill="#15803d" stroke="#86efac" stroke-width="3"/><text x="934" y="369" fill="#fff">1</text>
+ <circle cx="1023" cy="364" r="22" fill="#16a34a"/><text x="1023" y="369" fill="#fff">2</text>
+ <circle cx="1112" cy="364" r="22" fill="#22c55e"/><text x="1112" y="369" fill="#fff">4</text>
 
-    <circle cx="756" cy="438" r="22" fill="#22c55e"/><text x="756" y="443" fill="#fff">3</text>
-    <circle cx="845" cy="438" r="22" fill="#16a34a"/><text x="845" y="443" fill="#fff">2</text>
-    <circle cx="934" cy="438" r="22" fill="#16a34a"/><text x="934" y="443" fill="#fff">1</text>
-    <circle cx="1023" cy="438" r="22" fill="#22c55e"/><text x="1023" y="443" fill="#fff">3</text>
-    <circle cx="1112" cy="438" r="22" fill="#f59e0b"/><text x="1112" y="443" fill="#06101f">7</text>
+ <circle cx="756" cy="438" r="22" fill="#22c55e"/><text x="756" y="443" fill="#fff">3</text>
+ <circle cx="845" cy="438" r="22" fill="#16a34a"/><text x="845" y="443" fill="#fff">2</text>
+ <circle cx="934" cy="438" r="22" fill="#16a34a"/><text x="934" y="443" fill="#fff">1</text>
+ <circle cx="1023" cy="438" r="22" fill="#22c55e"/><text x="1023" y="443" fill="#fff">3</text>
+ <circle cx="1112" cy="438" r="22" fill="#f59e0b"/><text x="1112" y="443" fill="#06101f">7</text>
 
-    <circle cx="756" cy="512" r="22" fill="#f59e0b"/><text x="756" y="517" fill="#06101f">8</text>
-    <circle cx="845" cy="512" r="22" fill="#22c55e"/><text x="845" y="517" fill="#fff">4</text>
-    <circle cx="934" cy="512" r="22" fill="#22c55e"/><text x="934" y="517" fill="#fff">3</text>
-    <circle cx="1023" cy="512" r="22" fill="#f59e0b"/><text x="1023" y="517" fill="#06101f">6</text>
-    <circle cx="1112" cy="512" r="22" fill="#ef4444"/><text x="1112" y="517" fill="#fff">12</text>
-  </g>
-  <rect x="680" y="582" width="508" height="54" rx="10" fill="#162033" stroke="#334155"/>
-  <text x="934" y="615" fill="#e2e8f0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="600" text-anchor="middle">EXIF / IPTC Binary GPS Photo Geotagging • Points Quota Engine</text>
+ <circle cx="756" cy="512" r="22" fill="#f59e0b"/><text x="756" y="517" fill="#06101f">8</text>
+ <circle cx="845" cy="512" r="22" fill="#22c55e"/><text x="845" y="517" fill="#fff">4</text>
+ <circle cx="934" cy="512" r="22" fill="#22c55e"/><text x="934" y="517" fill="#fff">3</text>
+ <circle cx="1023" cy="512" r="22" fill="#f59e0b"/><text x="1023" y="517" fill="#06101f">6</text>
+ <circle cx="1112" cy="512" r="22" fill="#ef4444"/><text x="1112" y="517" fill="#fff">12</text>
+ </g>
+ <rect x="680" y="582" width="508" height="54" rx="10" fill="#162033" stroke="#334155"/>
+ <text x="934" y="615" fill="#e2e8f0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="600" text-anchor="middle">EXIF / IPTC Binary GPS Photo Geotagging • Points Quota Engine</text>
 </svg>
