@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Case Study: Social Commerce, Multi-Vendor Marketplace &amp; Live-Streaming Super-App — Abdelrahman Mostafa</title>
+  <meta name="description" content="Executive case study: All-in-one social commerce, multi-vendor marketplace, service booking, live streaming, digital wallet, and affiliate platform built with Laravel 12, Filament v3, and Livewire." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%2338bdf8' font-family='Segoe UI,Arial,sans-serif' font-weight='800' font-size='28'%3EAM%3C/text%3E%3C/svg%3E" />
+  <style>
+    :root{--bg:#070b14;--surface:#0f172a;--surface2:#162033;--border:rgba(148,163,184,.18);--text:#f1f5f9;--muted:#94a3b8;--accent:#38bdf8;--accent2:#818cf8}
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:"Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;padding-bottom:80px}
+    a{color:var(--accent);text-decoration:none}
+    .wrap{max-width:960px;margin:0 auto;padding:0 24px}
+    nav{position:sticky;top:0;z-index:20;background:rgba(7,11,20,.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:16px 0}
+    .nav-row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:10px;font-weight:600;font-size:.88rem;border:1px solid var(--border);background:var(--surface2);color:var(--text)}
+    .btn-primary{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#06101f;border:none}
+    .btn-wa{background:rgba(37,211,102,.15);border-color:rgba(37,211,102,.45);color:#86efac}
+    .hero{padding:44px 0 28px}
+    .kicker{font-size:.76rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+    h1{font-size:clamp(1.8rem,3.4vw,2.6rem);line-height:1.15;margin-bottom:14px}
+    .lead{color:var(--muted);font-size:1.05rem;margin-bottom:24px}
+    .cover{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:16px;border:1px solid var(--border);margin-bottom:32px}
+    .grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-bottom:32px}
+    .kpi{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:18px}
+    .kpi b{display:block;font-size:1.25rem;color:var(--accent);margin-bottom:2px}
+    .kpi span{font-size:.84rem;color:var(--muted)}
+    section{margin-bottom:34px}
+    h2{font-size:1.3rem;margin-bottom:12px;color:#f8fafc}
+    p,li{color:#cbd5e1;font-size:.96rem}
+    ul{padding-left:20px;display:grid;gap:10px}
+    .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+    .tag{padding:5px 12px;border-radius:8px;background:var(--surface2);border:1px solid var(--border);font-size:.82rem;font-family:Consolas,monospace;color:#bae6fd}
+    .cta{background:linear-gradient(135deg,rgba(56,189,248,.12),rgba(129,140,248,.12));border:1px solid rgba(56,189,248,.3);border-radius:18px;padding:28px;text-align:center;margin-top:40px}
+    .cta-row{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:18px}
+  </style>
+</head>
+<body>
+  <nav><div class="wrap nav-row"><a class="btn" href="../">← All 47 Projects</a><div style="display:flex;gap:10px;"><a class="btn" href="../cv.html">CV</a><a class="btn btn-primary" href="https://wa.me/201128582404?text=Hi%20Abdelrahman%2C%20I%20read%20your%20Social%20Commerce%20Super-App%20case%20study." target="_blank" rel="noopener">Discuss Marketplace / Super-App</a></div></div></nav>
+  <main class="wrap">
+    <div class="hero">
+      <div class="kicker">Case Study • Social Commerce, Multi-Vendor &amp; Live-Streaming Super-App</div>
+      <h1>All-in-One Social Commerce, Multi-Vendor Marketplace &amp; Booking Super-App</h1>
+      <p class="lead">Bringing together multi-vendor e-commerce, service appointments, live streaming, social feeds, digital wallets, affiliates, and real-time chat inside one unified bilingual platform.</p>
+      <img class="cover" src="../assets/portfolio/42-social-commerce-superapp.jpg" alt="Social Commerce & Multi-Vendor Super-App" />
+      <div class="grid3">
+        <div class="kpi"><b>3 Dedicated Portals</b><span>Admin · Merchant · Service Provider</span></div>
+        <div class="kpi"><b>Commerce + Booking</b><span>Stores, Orders &amp; Appointments</span></div>
+        <div class="kpi"><b>Social + Fintech</b><span>Live Streams, Wallets &amp; Affiliates</span></div>
+      </div>
+    </div>
+
+    <section>
+      <h2>1. Business Challenge</h2>
+      <p>Modern regional marketplaces compete not only on catalog size, but on engagement and retention. Combining product shopping, local service booking, creator live-streaming, social discovery, affiliate marketing, and instant digital payouts typically requires stitching together half a dozen disconnected SaaS tools—creating fragmented user experiences and high operating costs.</p>
+    </section>
+
+    <section>
+      <h2>2. Solution &amp; Core Capabilities</h2>
+      <ul>
+        <li><strong>Multi-Vendor E-Commerce &amp; Storefronts:</strong> Complete store management with configurable product options, carts, coupons, shipping partners, promotional campaigns, ratings, and order tracking.</li>
+        <li><strong>Service Provider Booking Engine:</strong> Specialized service directories, availability slot scheduling, optional service add-ons, and appointment management.</li>
+        <li><strong>Social Discovery, Stories &amp; Live Streaming:</strong> Interactive social feeds, short videos, 24-hour stories, live streaming with virtual gifts, and real-time multi-user chat rooms.</li>
+        <li><strong>Built-In Wallets, Affiliates &amp; Regional Payments:</strong> Digital user wallets, transaction histories, affiliate referral tracking, bank payout &amp; withdrawal approvals, OTP verification, and regional online checkout.</li>
+        <li><strong>Three Role-Based Management Panels:</strong> Dedicated bilingual (Arabic/English) dashboards for Platform Admins, Store Merchants, and Service Providers with granular role permissions.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. Business Impact &amp; Value</h2>
+      <ul>
+        <li><strong>Higher Engagement &amp; Retention:</strong> Merging social feeds, stories, and live-stream gifting directly with shopping and booking turned passive visitors into repeat community buyers.</li>
+        <li><strong>Multiple Monetization Streams:</strong> Supported marketplace commissions, service bookings, paid promotions, virtual gifts, and affiliate-driven growth from a single platform.</li>
+        <li><strong>Self-Service Partner Scale:</strong> Dedicated Merchant and Service Provider panels allowed businesses to onboard, manage catalogs/schedules, and track payouts independently.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Technology Stack &amp; Skills</h2>
+      <div class="tags">
+        <span class="tag">Laravel 12</span><span class="tag">PHP 8.2+</span><span class="tag">Filament v3</span><span class="tag">Livewire Flux / Volt</span><span class="tag">MySQL</span><span class="tag">Pusher</span><span class="tag">Moyasar</span><span class="tag">Vonage OTP</span><span class="tag">Spatie RBAC / Media</span><span class="tag">Bilingual AR/EN</span>
+      </div>
+    </section>
+
+    <div class="cta">
+      <h2>Building a Multi-Vendor Marketplace, Booking Platform, or Social Super-App?</h2>
+      <p>Let's design a scalable, revenue-ready platform tailored to your market.</p>
+      <div class="cta-row">
+        <a class="btn btn-wa" href="https://wa.me/201128582404?text=Hi%20Abdelrahman%2C%20I%20read%20your%20Social%20Commerce%20Super-App%20case%20study." target="_blank" rel="noopener">💬 Chat on WhatsApp</a>
+        <a class="btn btn-primary" href="https://www.upwork.com/freelancers/~01448c570fc7f814d5" target="_blank" rel="noopener">Hire on Upwork (5.0★)</a>
+        <a class="btn" href="./voip-ai-crm.html">Back to Case Study 1 →</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
